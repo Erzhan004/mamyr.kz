@@ -1,0 +1,31 @@
+{
+  "companyImages": [
+    "assets/images/company/company-1.jpg",
+    "assets/images/company/company-2.jpg",
+    "assets/images/company/company-3.jpg",
+    "assets/images/company/company-4.jpg",
+    "assets/images/company/company-5.jpg",
+    "assets/images/company/company-6.jpg",
+    "assets/images/company/company-7.jpg",
+    "assets/images/company/company-8.jpg",
+    "assets/images/company/gallery-1.png",
+    "assets/images/company/gallery-2.webp",
+    "assets/images/company/gallery-3.webp",
+    "assets/images/company/gallery-4.webp",
+    "assets/images/company/gallery-5.webp",
+    "assets/images/company/gallery-6.webp",
+    "assets/images/company/gallery-7.webp",
+    "assets/images/company/gallery-8.webp",
+    "assets/images/company/gallery-9.webp",
+    "assets/images/company/gallery-10.webp",
+    "assets/images/company/gallery-11.webp",
+    "assets/images/company/gallery-12.webp",
+    "assets/images/company/gallery-13.webp",
+    "assets/images/company/gallery-14.webp",
+    "assets/images/company/gallery-15.webp",
+    "assets/images/company/gallery-16.webp"
+  ],
+  "hero": "assets/images/hero.png",
+  "downloadedProducts": 33,
+  "downloadedCategories": 8
+}

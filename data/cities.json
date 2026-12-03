@@ -1,0 +1,68 @@
+[
+  {
+    "id": "almaty",
+    "slug": "almaty",
+    "nameRu": "Алматы",
+    "nameKz": "Алматы"
+  },
+  {
+    "id": "astana",
+    "slug": "astana",
+    "nameRu": "Астана",
+    "nameKz": "Астана"
+  },
+  {
+    "id": "shymkent",
+    "slug": "shymkent",
+    "nameRu": "Шымкент",
+    "nameKz": "Шымкент"
+  },
+  {
+    "id": "aktau",
+    "slug": "aktau",
+    "nameRu": "Актау",
+    "nameKz": "Ақтау"
+  },
+  {
+    "id": "aktobe",
+    "slug": "aktobe",
+    "nameRu": "Актобе",
+    "nameKz": "Ақтөбе"
+  },
+  {
+    "id": "atyrau",
+    "slug": "atyrau",
+    "nameRu": "Атырау",
+    "nameKz": "Атырау"
+  },
+  {
+    "id": "karaganda",
+    "slug": "karaganda",
+    "nameRu": "Караганда",
+    "nameKz": "Қарағанды"
+  },
+  {
+    "id": "kostanay",
+    "slug": "kostanay",
+    "nameRu": "Костанай",
+    "nameKz": "Қостанай"
+  },
+  {
+    "id": "pavlodar",
+    "slug": "pavlodar",
+    "nameRu": "Павлодар",
+    "nameKz": "Павлодар"
+  },
+  {
+    "id": "uralsk",
+    "slug": "uralsk",
+    "nameRu": "Уральск",
+    "nameKz": "Орал"
+  },
+  {
+    "id": "ust-kamenogorsk",
+    "slug": "ust-kamenogorsk",
+    "nameRu": "Усть-Каменогорск",
+    "nameKz": "Өскемен"
+  }
+]

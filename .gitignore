@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+.vscode/
+*.tmp
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+.cache/

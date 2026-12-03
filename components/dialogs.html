@@ -1,0 +1,27 @@
+<div class="modal-root" id="modal-city" hidden aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal stack" role="dialog" aria-modal="true" aria-labelledby="city-title" tabindex="-1">
+    <div class="modal__head"><h2 class="modal__title" id="city-title" data-i18n="city.select">Выберите город</h2><button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button></div>
+    <label class="field"><span data-i18n="city.search">Найти город</span><input class="input" type="search" id="city-search" autocomplete="off"></label>
+    <div class="city-list" id="city-list"></div>
+  </div>
+</div>
+<div class="modal-root" id="modal-request" hidden aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal modal--lg" role="dialog" aria-modal="true" aria-labelledby="request-title" tabindex="-1">
+    <div class="modal__head"><h2 class="modal__title" id="request-title" data-i18n="actions.request">Оставить заявку</h2><button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button></div>
+    <form class="stack" id="request-form" data-mamyr-form method="post" novalidate>
+      <input type="hidden" name="type" value="consultation"><input type="hidden" name="productId"><input type="hidden" name="productName"><input type="hidden" name="article">
+      <p data-product-summary hidden><strong data-summary-name></strong><br><span data-summary-article></span></p>
+      <label class="field"><span class="field__label" data-i18n="form.name">Ваше имя</span><input class="input" name="name" autocomplete="given-name"></label>
+      <label class="field"><span class="field__label"><span data-i18n="form.phone">Телефон</span> *</span><input class="input" type="tel" name="phone" autocomplete="tel" aria-describedby="phone-error" required><span id="phone-error" class="field__error" data-error-for="phone" aria-live="polite"></span></label>
+      <p>Ваш город: <strong data-form-city>Город не выбран</strong></p>
+      <div data-qty-wrap hidden><label class="field"><span class="field__label" data-i18n="product.quantity">Количество</span><input class="input" type="number" min="1" step="1" name="quantity"></label></div>
+      <label class="field"><span class="field__label" data-i18n="form.comment">Комментарий</span><textarea class="textarea" name="comment" rows="3"></textarea></label>
+      <label class="checkbox"><input type="checkbox" name="consent" aria-describedby="consent-error" required><span><span data-i18n="form.consent">Я согласен на обработку персональных данных</span>. <a class="link" href="privacy.html" target="_blank" rel="noopener" data-i18n="footer.privacy">Политика конфиденциальности</a></span></label>
+      <span class="field__error" id="consent-error" data-error-for="consent" aria-live="polite"></span>
+      <p class="text-caption">Это демонстрация. Не указывайте реальные персональные данные.</p>
+      <button class="btn btn--primary" type="submit" data-i18n="form.submit">Отправить заявку</button>
+    </form>
+  </div>
+</div>
