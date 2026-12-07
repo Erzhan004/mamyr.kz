@@ -177,5 +177,68 @@
     ],
     "parentId": null,
     "sortOrder": 11
+  },
+  {
+    "id": "stone-wool-boards",
+    "slug": "stone-wool-boards",
+    "nameRu": "Плиты каменной ваты",
+    "nameKz": "Тас мақта тақталары",
+    "descriptionRu": "Жёсткие и полужёсткие плиты для фасадов, кровли и перегородок.",
+    "descriptionKz": "Фасад, шатыр және қалқаларға арналған қатты және жартылай қатты тақталар.",
+    "productCount": 0,
+    "image": "assets/images/categories/stone-wool.jpg",
+    "filterKeys": [
+      "thickness",
+      "density"
+    ],
+    "parentId": "stone-wool",
+    "sortOrder": 1
+  },
+  {
+    "id": "stone-wool-mats",
+    "slug": "stone-wool-mats",
+    "nameRu": "Маты и рулоны",
+    "nameKz": "Төсеніштер мен орамдар",
+    "descriptionRu": "Мягкие маты для каркасных конструкций и перекрытий.",
+    "descriptionKz": "Қаңқалы құрылымдар мен жабындарға арналған жұмсақ төсеніштер.",
+    "productCount": 0,
+    "image": "assets/images/categories/stone-wool.jpg",
+    "filterKeys": [
+      "thickness"
+    ],
+    "parentId": "stone-wool",
+    "sortOrder": 2
+  },
+  {
+    "id": "vapor-films",
+    "slug": "vapor-films",
+    "nameRu": "Пароизоляционные плёнки",
+    "nameKz": "Бу оқшаулағыш үлдірлер",
+    "descriptionRu": "Плёнки для защиты утеплителя от паропереноса.",
+    "descriptionKz": "Жылу оқшаулағышты будан қорғауға арналған үлдірлер.",
+    "productCount": 0,
+    "image": "assets/images/categories/vapor-barrier.jpg",
+    "filterKeys": [
+      "width",
+      "area"
+    ],
+    "parentId": "vapor-barrier",
+    "sortOrder": 1
+  },
+  {
+    "id": "vapor-membranes",
+    "slug": "vapor-membranes",
+    "nameRu": "Гидро-ветрозащитные мембраны",
+    "nameKz": "Гидро-желден қорғау мембраналары",
+    "descriptionRu": "Диффузионные мембраны для кровель и фасадов.",
+    "descriptionKz": "Шатыр мен фасадқа арналған диффузиялық мембраналар.",
+    "productCount": 0,
+    "image": "assets/images/categories/vapor-barrier.jpg",
+    "filterKeys": [
+      "width",
+      "area"
+    ],
+    "parentId": "vapor-barrier",
+    "sortOrder": 2
   }
 ]

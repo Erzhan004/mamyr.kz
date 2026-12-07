@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Концепт B — Professional Commercial Catalogue · МАМЫР</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/concepts/concept-shared.css">
+  <link rel="stylesheet" href="assets/css/concepts/concept-b.css">
+</head>
+<body class="b" data-concept="b">
+  <div class="concept-banner">
+    <strong>Концепт B · Professional Commercial Catalogue</strong> — визуальный вариант для утверждения. Рабочий сайт не изменён.
+    <div class="concept-banner__nav">
+      <a href="concepts.html">Все концепции</a>
+      <a href="concept-a.html">Концепт A</a>
+      <a href="concept-c.html">Концепт C</a>
+      <a href="index.html">Текущая версия</a>
+    </div>
+  </div>
+
+  <div class="b-util">
+    <div class="b-wrap b-util__row">
+      <div>
+        <button type="button">Выберите город</button>
+        · <a href="delivery.html">Доставка</a>
+        · <a href="contacts.html">Филиалы</a>
+      </div>
+      <div>RU / KZ</div>
+    </div>
+  </div>
+
+  <header class="b-mainbar">
+    <div class="b-wrap b-mainbar__row">
+      <a class="b-logo" href="concept-b.html" aria-label="МАМЫР">
+        <img src="assets/images/logo-mamyr.png" alt="МАМЫР" width="130" height="36">
+      </a>
+      <a class="b-catalog-btn" href="catalog.html">Каталог</a>
+      <form class="b-search" action="search.html" method="get" role="search">
+        <label class="sr-only" for="b-q">Поиск</label>
+        <input id="b-q" type="search" name="q" placeholder="Название, артикул, производитель">
+        <button type="submit">Найти</button>
+      </form>
+      <div class="b-contacts">
+        <a href="tel:+77087088811">+7 (708) 708 88 11</a>
+        <span>Единый контакт-центр</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="b-nav" aria-label="Основная навигация">
+    <div class="b-wrap">
+      <div class="b-nav__list">
+        <a href="catalog.html">Каталог продукции</a>
+        <a href="applications.html">Области применения</a>
+        <a href="brands.html">Производители</a>
+        <a href="about.html">О компании</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="calculator.html">Калькулятор Изоспан</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="b-entry">
+    <div class="b-wrap b-entry__row">
+      <div>
+        <h1>Каталог изоляционных материалов</h1>
+        <p>Подбор по категории, области применения и производителю. Цены и наличие уточняются по городу филиала.</p>
+      </div>
+      <div class="b-entry__cta">
+        <a class="b-btn b-btn--primary" href="catalog.html">Открыть каталог</a>
+        <a class="b-btn b-btn--ghost" href="applications.html">По назначению</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="b-wrap b-workspace">
+    <div class="b-workspace__head">
+      <h2>Категории продукции</h2>
+      <span data-concept-count></span>
+    </div>
+    <div class="b-matrix" data-concept-matrix></div>
+
+    <div class="b-tools">
+      <h3>Быстрый подбор по конструкции</h3>
+      <div class="b-chips" data-concept-chips></div>
+    </div>
+
+    <div class="b-split">
+      <div class="b-split__photo">
+        <img src="assets/images/applications/roof.jpg" alt="Материалы для кровли" width="900" height="560" loading="lazy">
+      </div>
+      <div class="b-split__copy">
+        <h3>Профессиональный подбор без лишних шагов</h3>
+        <p>Знаете материал — используйте поиск. Знаете задачу — выберите область применения. Нужна консультация — оставьте заявку менеджеру филиала.</p>
+        <div class="b-brands">
+          <a href="brand.html?id=technonicol">ТЕХНОНИКОЛЬ</a>
+          <a href="brand.html?id=penoplex">ПЕНОПЛЭКС</a>
+          <a href="brand.html?id=ursa">URSA</a>
+          <a href="brand.html?id=isospan">ИЗОСПАН</a>
+          <a href="brand.html?id=baswool">BASWOOL</a>
+          <a href="brand.html?id=izoterm">IZOTERM</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="b-footer">
+    <div class="b-wrap b-footer__row">
+      <div>
+        <strong>ГК МАМЫР</strong>
+        Поставка изоляционных материалов с 1996 года
+      </div>
+      <div>
+        <strong>Сервисы</strong>
+        <div><a href="delivery.html">Доставка</a></div>
+        <div><a href="certificates.html">Сертификаты</a></div>
+      </div>
+      <div>
+        <strong>Компания</strong>
+        <div><a href="about.html">О компании</a></div>
+        <div><a href="contacts.html">Контакты</a></div>
+      </div>
+      <div>
+        <strong>Связь</strong>
+        <div><a href="tel:+77087088811">+7 (708) 708 88 11</a></div>
+        <div><a href="mailto:info@mamyr.kz">info@mamyr.kz</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="b-mobile-bar">
+    <a class="b-btn b-btn--ghost" href="catalog.html">Каталог</a>
+    <a class="b-btn b-btn--primary" href="tel:+77087088811">Позвонить</a>
+  </div>
+
+  <script src="assets/js/concepts.js"></script>
+</body>
+</html>

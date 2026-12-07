@@ -15,6 +15,7 @@
     const cats = document.querySelector("[data-home-categories]");
     if (cats) {
       cats.innerHTML = data.categories
+        .filter((c) => !c.parentId)
         .slice()
         .sort((a, b) => a.sortOrder - b.sortOrder)
         .map(MamyrUI.categoryCard)
@@ -37,6 +38,7 @@
     const host = document.querySelector("[data-catalog-grid]");
     if (host) {
       host.innerHTML = data.categories
+        .filter((c) => !c.parentId)
         .slice()
         .sort((a, b) => a.sortOrder - b.sortOrder)
         .map(MamyrUI.categoryCard)
@@ -62,6 +64,9 @@
     if (crumb) crumb.textContent = title;
 
     let allProducts = data.products.filter((p) => p.categoryId === category.id);
+    if (!allProducts.length && category.parentId) {
+      allProducts = data.products.filter((p) => p.categoryId === category.parentId);
+    }
     let state = MamyrFilters.parseState(MamyrFilters.getParams());
 
     const brandsMap = Object.fromEntries(data.brands.map((b) => [b.id, b]));
@@ -547,20 +552,24 @@
   }
 
   async function aboutPage() {
-    const host = document.querySelector("[data-company-gallery]");
+    const host = document.querySelector("[data-about-brands]");
     if (!host) return;
-    try {
-      const meta = await MamyrData.load("media-meta");
-      const images = (meta.companyImages || []).slice(0, 12);
-      host.innerHTML = images
-        .map(
-          (src) =>
-            `<figure><img src="${src}" alt="Фото ГК МАМЫР" width="640" height="480" loading="lazy"></figure>`
-        )
-        .join("");
-    } catch (e) {
-      console.warn(e);
-    }
+    const brands = await MamyrData.load("brands");
+    const preferred = ["technonicol", "penoplex", "knauf", "ursa", "baswool", "isospan"];
+    const byId = Object.fromEntries(brands.map((b) => [b.id, b]));
+    const list = preferred.map((id) => byId[id]).filter(Boolean);
+    const fallback = brands.slice(0, 6);
+    const shown = list.length ? list : fallback;
+    host.innerHTML = shown
+      .map((brand) => {
+        const logo = brand.logo
+          ? `<img src="${brand.logo}" alt="" width="160" height="48" loading="lazy">`
+          : `<span>${brand.name}</span>`;
+        return `<a class="about-brands__item" href="brand.html?id=${encodeURIComponent(
+          brand.slug
+        )}" aria-label="${brand.name}">${logo}</a>`;
+      })
+      .join("");
   }
 
   global.MamyrPages = {

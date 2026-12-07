@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>О компании — МАМЫР</title>
-<meta name="description" content="История ГК МАМЫР с 1996 года, сеть представительств и ассортимент материалов.">
+<meta name="description" content="Группа компаний МАМЫР — поставщик тепло-, гидро- и звукоизоляции в Казахстане с 1996 года.">
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/reset.css">
 <link rel="stylesheet" href="assets/css/base.css">
@@ -57,11 +57,38 @@
   <div class="header-main"><div class="container header-main__inner">
     <a class="logo" href="index.html" aria-label="МАМЫР"><img src="assets/images/logo-mamyr.png" alt="МАМЫР" width="120" height="36" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'"><span class="logo__text" style="display:none">МАМЫР</span></a>
     <div class="header-catalog-wrap" data-mega-wrap>
-      <button type="button" class="btn btn--secondary catalog-btn" data-mega-toggle aria-expanded="false" aria-controls="mega-menu"><svg class="icon"><use href="#i-grid"></use></svg> <span data-i18n="nav.catalog">Каталог</span></button>
-      <div class="mega" id="mega-menu"><div class="container mega__inner">
-        <div class="mega__cats" data-mega-cats></div>
-        <div class="mega__panel" data-mega-panel></div>
-      </div></div>
+      <button type="button" class="catalog-btn" data-mega-toggle aria-expanded="false" aria-controls="mega-menu" aria-haspopup="dialog">
+        <span class="catalog-btn__icon catalog-btn__icon--menu" aria-hidden="true"><svg class="icon"><use href="#i-menu"></use></svg></span>
+        <span class="catalog-btn__icon catalog-btn__icon--close" aria-hidden="true"><svg class="icon"><use href="#i-close"></use></svg></span>
+        <span class="catalog-btn__label" data-i18n="nav.catalog">Каталог</span>
+        <span class="catalog-btn__chevron" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron-down"></use></svg></span>
+      </button>
+      <div class="mega" id="mega-menu" role="dialog" aria-modal="true" aria-labelledby="mega-title" hidden>
+        <div class="mega__toolbar">
+          <button type="button" class="mega__back" data-mega-back hidden>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+            <span>Назад</span>
+          </button>
+          <strong class="mega__title" id="mega-title" data-mega-title>Каталог продукции</strong>
+          <button type="button" class="btn btn--icon mega__close" data-mega-close aria-label="Закрыть">
+            <svg class="icon"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <div class="mega__tools">
+          <a class="mega__all-products" href="catalog.html">Все товары</a>
+        </div>
+        <div class="mega__body">
+          <div class="container mega__inner">
+            <div class="mega__cats" data-mega-cats></div>
+            <div class="mega__panel" data-mega-panel></div>
+          </div>
+        </div>
+        <div class="mega__footer">
+          <div class="container">
+            <a class="mega__full-catalog" href="catalog.html">Перейти в полный каталог</a>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="header-search" data-search-root>
       <form role="search" action="search.html"><div class="input-group"><span class="input-group__icon"><svg class="icon"><use href="#i-search"></use></svg></span>
@@ -83,7 +110,6 @@
     <div class="search-suggest" data-search-suggest></div>
   </div>
   <nav class="header-nav" aria-label="Основная навигация"><div class="container"><ul class="header-nav__list">
-    <li><a class="header-nav__link" href="catalog.html" data-nav="catalog" data-i18n="nav.catalog">Каталог продукции</a></li>
     <li><a class="header-nav__link" href="applications.html" data-nav="applications" data-i18n="nav.applications">Области применения</a></li>
     <li><a class="header-nav__link" href="brands.html" data-nav="brands" data-i18n="nav.brands">Производители</a></li>
     <li><a class="header-nav__link" href="about.html" data-nav="about" data-i18n="nav.about">О компании</a></li>
@@ -95,8 +121,6 @@
   <div class="mobile-menu__head"><strong>Меню</strong><button type="button" class="btn btn--icon" data-mobile-close aria-label="Закрыть"><svg class="icon"><use href="#i-close"></use></svg></button></div>
   <div class="mobile-menu__body">
     <div class="mobile-menu__list">
-      <button type="button" data-mobile-accordion>Каталог <svg class="icon"><use href="#i-chevron-down"></use></svg></button>
-      <div class="mobile-menu__sub" data-mobile-cats></div>
       <a href="applications.html" data-mobile-close-link>Области применения</a>
       <a href="brands.html" data-mobile-close-link>Производители</a>
       <a href="about.html" data-mobile-close-link>О компании</a>
@@ -108,50 +132,125 @@
     </div>
   </div>
 </div>
-<main id="main" class="site-main page container" tabindex="-1">
-<div class="page-head">
-  <nav class="breadcrumbs" aria-label="Хлебные крошки">
-    <a class="link" href="index.html">Главная</a>
-    <span class="breadcrumbs__sep" aria-hidden="true">/</span>
-    <span aria-current="page">О компании</span>
-  </nav>
-  <h1>О компании МАМЫР</h1>
-</div>
-<p class="text-body-lg">С 1996 года группа компаний МАМЫР поставляет тепло-, гидро- и звукоизоляционные материалы для строительства в Казахстане.</p>
+<main id="main" class="site-main about-page" tabindex="-1">
 
-<figure class="about-hero">
-  <img src="assets/images/hero.png" alt="Материалы и объекты ГК МАМЫР" width="1280" height="640" loading="eager">
-</figure>
-
-<section class="section section--tight">
-  <div class="section__head"><h2>От склада до объекта</h2></div>
-  <div class="about-split">
-    <p>Филиалы и региональные склады работают в 11 городах. Компания поставляет материалы по Казахстану и помогает частным заказчикам, торговым точкам и строительным организациям подобрать изоляцию и рассчитать её количество.</p>
-    <img src="assets/images/company/company-1.jpg" alt="Фотоматериалы компании МАМЫР" width="640" height="420" loading="lazy">
+<section class="about-hero" aria-labelledby="about-hero-title">
+  <div class="about-hero__inner container">
+    <div class="about-hero__content">
+      <nav class="breadcrumbs about-hero__crumbs" aria-label="Хлебные крошки">
+        <a class="link" href="index.html">Главная</a>
+        <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+        <span aria-current="page">О компании</span>
+      </nav>
+      <span class="about-hero__accent" aria-hidden="true"></span>
+      <p class="about-hero__eyebrow">Группа компаний МАМЫР</p>
+      <h1 id="about-hero-title">Надёжный поставщик изоляционных материалов</h1>
+      <p class="about-hero__year">С 1996 года</p>
+      <p class="about-hero__lead">Группа компаний МАМЫР специализируется на поставках тепло-, гидро- и звукоизоляционных материалов для частного, коммерческого и промышленного строительства в Казахстане.</p>
+    </div>
+    <figure class="about-hero__media">
+      <img
+        src="assets/images/about/warehouse-hero.webp"
+        alt="Демонстрационная иллюстрация: погрузочная зона склада с изоляционными материалами"
+        width="1024"
+        height="768"
+        fetchpriority="high"
+        decoding="async"
+      >
+    </figure>
   </div>
 </section>
 
-<div class="facts-strip">
-  <div class="facts-strip__item"><strong class="facts-strip__value">1996</strong><span class="facts-strip__label">Год основания</span></div>
-  <div class="facts-strip__item"><strong class="facts-strip__value">11 городов</strong><span class="facts-strip__label">Филиалы и региональные склады</span></div>
-  <div class="facts-strip__item"><strong class="facts-strip__value">Поставка по РК</strong><span class="facts-strip__label">Со склада на ваш объект</span></div>
-</div>
-
-<section class="section section--tight">
-  <div class="section__head"><h2>Фотогалерея</h2></div>
-  <div class="gallery-grid" data-company-gallery></div>
-  <p class="text-caption" style="margin-top:1rem">Фотографии с действующего сайта mamyr.kz.</p>
-</section>
-
-<section class="section section--tight">
-  <div class="section__head"><h2>Материалы и производители</h2><a class="link" href="brands.html">К производителям →</a></div>
-  <div class="about-split">
-    <p>В ассортименте — каменная и стеклянная вата, экструдированный пенополистирол, мембраны, техническая изоляция и комплектующие. Среди представленных марок — URSA, BASWOOL, ЭКОВЕР, IZOTERM, ТЕХНОНИКОЛЬ, ПЕНОПЛЭКС, Misot-Flex, Изоспан и Armacell.</p>
-    <img src="assets/images/categories/stone-wool.jpg" alt="Каменная вата в ассортименте МАМЫР" width="640" height="420" loading="lazy">
+<section class="about-stats" aria-label="Компания в цифрах">
+  <div class="about-stats__inner container">
+    <div class="about-stats__item">
+      <strong class="about-stats__value about-stats__value--accent">1996</strong>
+      <span class="about-stats__label">На рынке изоляционных материалов</span>
+    </div>
+    <div class="about-stats__item">
+      <strong class="about-stats__value">11 городов</strong>
+      <span class="about-stats__label">Филиалы и региональные склады</span>
+    </div>
+    <div class="about-stats__item">
+      <strong class="about-stats__value">Казахстан</strong>
+      <span class="about-stats__label">География поставок</span>
+    </div>
   </div>
 </section>
 
-<p class="text-caption">Источник: <a class="link" href="https://mamyr.kz/">официальный сайт ГК МАМЫР</a>.</p>
+<section class="about-solutions" aria-labelledby="about-solutions-title">
+  <div class="about-solutions__inner container">
+    <h2 id="about-solutions-title" class="about-solutions__title">Комплексные решения для строительства</h2>
+    <figure class="about-solutions__media">
+      <img
+        src="assets/images/about/insulation-materials.webp"
+        alt="Демонстрационная иллюстрация: теплоизоляция, рулонные материалы и стеновая конструкция"
+        width="1024"
+        height="768"
+        loading="lazy"
+        decoding="async"
+      >
+    </figure>
+    <div class="about-solutions__content">
+      <p class="about-solutions__text">МАМЫР предлагает изоляционные материалы для различных строительных задач — от утепления частного дома до обеспечения коммерческих и промышленных объектов.</p>
+      <ul class="about-directions">
+        <li><a href="category.html?id=stone-wool">Теплоизоляционные материалы <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></li>
+        <li><a href="category.html?id=vapor-barrier">Гидро- и пароизоляция <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></li>
+        <li><a href="category.html?id=stone-wool">Звукоизоляционные материалы <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></li>
+        <li><a href="category.html?id=technical-insulation">Техническая изоляция <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></li>
+        <li><a href="category.html?id=accessories">Сопутствующие строительные материалы <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></li>
+      </ul>
+      <a class="about-text-link" href="catalog.html">Каталог продукции →</a>
+    </div>
+  </div>
+</section>
+
+<section class="about-logistics" aria-labelledby="about-logistics-title">
+  <div class="about-logistics__inner container">
+    <div class="about-logistics__content">
+      <h2 id="about-logistics-title">От склада до строительного объекта</h2>
+      <p class="about-logistics__text">Региональная складская инфраструктура позволяет организовывать поставки изоляционных материалов для частных покупателей, строительных организаций и промышленных предприятий.</p>
+      <ol class="about-steps">
+        <li><span class="about-steps__num">01</span><span class="about-steps__label">Помощь в подборе материалов</span></li>
+        <li><span class="about-steps__num">02</span><span class="about-steps__label">Комплектация продукции</span></li>
+        <li><span class="about-steps__num">03</span><span class="about-steps__label">Розничные и оптовые поставки</span></li>
+        <li><span class="about-steps__num">04</span><span class="about-steps__label">Организация доставки</span></li>
+      </ol>
+    </div>
+    <figure class="about-logistics__media">
+      <img
+        src="assets/images/about/warehouse-interior.webp"
+        alt="Демонстрационная иллюстрация: внутреннее пространство склада теплоизоляции с погрузчиком"
+        width="1024"
+        height="768"
+        loading="lazy"
+        decoding="async"
+      >
+    </figure>
+  </div>
+</section>
+
+<section class="about-brands" aria-labelledby="about-brands-title">
+  <div class="about-brands__inner container">
+    <div class="about-brands__intro">
+      <h2 id="about-brands-title">Производители в нашем каталоге</h2>
+      <p>Продукция ведущих производителей изоляционных материалов</p>
+    </div>
+    <div class="about-brands__grid" data-about-brands></div>
+    <p class="about-brands__note">Перечень отражает марки, представленные в каталоге мокапа. Не означает официального дилерства.</p>
+  </div>
+</section>
+
+<section class="about-docs" aria-labelledby="about-docs-title">
+  <div class="about-docs__inner container">
+    <div class="about-docs__copy">
+      <h2 id="about-docs-title">Документы и сертификаты продукции</h2>
+      <p>Техническая документация на материалы, представленные в нашем каталоге</p>
+    </div>
+    <a class="about-text-link" href="certificates.html">Смотреть документы →</a>
+  </div>
+</section>
+
 </main>
 <footer class="site-footer">
   <div class="container">
@@ -171,7 +270,9 @@
 </footer>
 <nav class="bottom-nav" aria-label="Мобильная навигация">
   <a href="index.html" data-nav="home"><svg class="icon"><use href="#i-home"></use></svg><span>Главная</span></a>
-  <a href="catalog.html" data-nav="catalog"><svg class="icon"><use href="#i-grid"></use></svg><span>Каталог</span></a>
+  <button type="button" data-mega-toggle data-nav="catalog" aria-expanded="false" aria-controls="mega-menu">
+    <svg class="icon"><use href="#i-grid"></use></svg><span>Каталог</span>
+  </button>
   <a href="search.html" data-nav="search"><svg class="icon"><use href="#i-search"></use></svg><span>Поиск</span></a>
   <a href="contacts.html" data-nav="contacts"><svg class="icon"><use href="#i-pin"></use></svg><span>Контакты</span></a>
 </nav>

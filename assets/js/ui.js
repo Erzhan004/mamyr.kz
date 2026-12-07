@@ -156,54 +156,141 @@
     });
   }
 
+  function isDesktopMega() {
+    return window.matchMedia("(min-width: 1024px)").matches;
+  }
+
   function bindMegaMenu() {
-    const wrap = document.querySelector("[data-mega-wrap]");
-    const btn = document.querySelector("[data-mega-toggle]");
     const mega = document.getElementById("mega-menu");
-    if (!btn || !mega) return;
+    const toggles = Array.from(document.querySelectorAll("[data-mega-toggle]"));
+    if (!mega || !toggles.length) return;
+
+    const catsHost = mega.querySelector("[data-mega-cats]");
+    const panel = mega.querySelector("[data-mega-panel]");
+    const backBtn = mega.querySelector("[data-mega-back]");
+    const closeBtns = mega.querySelectorAll("[data-mega-close]");
+    const titleEl = mega.querySelector("[data-mega-title]");
+    const rootTitle = "Каталог продукции";
+
+    function setExpanded(open) {
+      toggles.forEach((btn) => {
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.classList.toggle("is-open", open);
+      });
+    }
+
+    function resetMobileLevel() {
+      mega.classList.remove("is-drill");
+      if (backBtn) backBtn.hidden = true;
+      if (titleEl) titleEl.textContent = rootTitle;
+    }
 
     function close() {
       mega.classList.remove("is-open");
-      btn.setAttribute("aria-expanded", "false");
-    }
-    function open() {
-      mega.classList.add("is-open");
-      btn.setAttribute("aria-expanded", "true");
+      mega.hidden = true;
+      resetMobileLevel();
+      setExpanded(false);
+      document.body.classList.remove("is-locked");
     }
 
-    btn.addEventListener("click", () => {
+    function open() {
+      mega.hidden = false;
+      mega.classList.add("is-open");
+      setExpanded(true);
+      document.body.classList.add("is-locked");
+      if (!isDesktopMega()) resetMobileLevel();
+    }
+
+    function toggle(e) {
+      e.preventDefault();
+      e.stopPropagation();
       if (mega.classList.contains("is-open")) close();
       else open();
-    });
+    }
+
+    toggles.forEach((btn) => btn.addEventListener("click", toggle));
+    closeBtns.forEach((btn) => btn.addEventListener("click", close));
+
+    if (backBtn) {
+      backBtn.addEventListener("click", () => {
+        resetMobileLevel();
+        const first = mega.querySelector("[data-mega-cat]");
+        if (first && isDesktopMega()) activate(first, false);
+      });
+    }
+
     document.addEventListener("click", (e) => {
-      if (!wrap.contains(e.target)) close();
+      if (!mega.classList.contains("is-open") || !isDesktopMega()) return;
+      const onToggle = toggles.some((btn) => btn.contains(e.target));
+      if (mega.contains(e.target) || onToggle) return;
+      close();
     });
+
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") close();
+      if (e.key !== "Escape" || !mega.classList.contains("is-open")) return;
+      if (!isDesktopMega() && mega.classList.contains("is-drill")) {
+        resetMobileLevel();
+        return;
+      }
+      close();
+      toggles[0]?.focus();
     });
 
-    const cats = mega.querySelectorAll("[data-mega-cat]");
-    const panel = mega.querySelector("[data-mega-panel]");
-    cats.forEach((catBtn) => {
-      catBtn.addEventListener("mouseenter", () => activate(catBtn));
-      catBtn.addEventListener("focus", () => activate(catBtn));
-      catBtn.addEventListener("click", () => activate(catBtn));
-    });
+    mega.addEventListener(
+      "wheel",
+      (e) => {
+        if (!mega.classList.contains("is-open") || !isDesktopMega()) return;
+        const pane = e.target.closest(".mega__cats, .mega__panel") || catsHost || panel;
+        if (!pane) return;
+        e.preventDefault();
+        e.stopPropagation();
+        pane.scrollTop += e.deltaY;
+      },
+      { passive: false }
+    );
 
-    function activate(catBtn) {
-      cats.forEach((c) => c.setAttribute("aria-current", "false"));
+    function childrenOf(parentId) {
+      return (global.__mamyrCategories || []).filter((c) => c.parentId === parentId);
+    }
+
+    function activate(catBtn, drillMobile) {
+      if (!catBtn || !panel) return;
+      mega.querySelectorAll("[data-mega-cat]").forEach((c) => c.setAttribute("aria-current", "false"));
       catBtn.setAttribute("aria-current", "true");
-      if (!panel) return;
+
       const id = catBtn.getAttribute("data-mega-cat");
-      const name = catBtn.textContent.trim();
-      panel.innerHTML = `<div class="mega__panel-title">${name}</div>
-        <div class="mega__links">
-          <a href="category.html?id=${encodeURIComponent(id)}">${MamyrI18n.t("actions.allInCategory", "Все товары категории")}</a>
+      const cat = (global.__mamyrCategories || []).find((c) => c.slug === id || c.id === id);
+      const name = cat ? MamyrI18n.localized(cat, "name") : catBtn.textContent.trim();
+      const kids = childrenOf(cat ? cat.id : id);
+      const href = `category.html?id=${encodeURIComponent(id)}`;
+
+      const subLinks = kids.length
+        ? `<div class="mega__links">${kids
+            .slice()
+            .sort((a, b) => a.sortOrder - b.sortOrder)
+            .map(
+              (child) =>
+                `<a href="category.html?id=${encodeURIComponent(child.slug)}">${MamyrI18n.localized(
+                  child,
+                  "name"
+                )}</a>`
+            )
+            .join("")}</div>`
+        : "";
+
+      panel.innerHTML = `<div class="mega__panel-head">
+          <a class="mega__panel-title" href="${href}">${name}</a>
+          <a class="mega__cta" href="${href}">${MamyrI18n.t(
+        "actions.allInCategory",
+        "Все товары категории"
+      )}</a>
         </div>
+        ${subLinks}
         <div class="mega__aside">
-          <div class="mega__panel-title" style="font-size:0.875rem">${MamyrI18n.t("nav.applications", "Области применения")}</div>
+          <div class="mega__aside-title">${MamyrI18n.t("nav.applications", "Области применения")}</div>
           <div class="mega__links" data-mega-apps></div>
         </div>`;
+
       const appsHost = panel.querySelector("[data-mega-apps]");
       if (appsHost && global.__mamyrApps) {
         appsHost.innerHTML = global.__mamyrApps
@@ -211,8 +298,54 @@
           .map((a) => `<a href="application.html?id=${a.slug}">${MamyrI18n.localized(a, "name")}</a>`)
           .join("");
       }
+
+      if (drillMobile && !isDesktopMega()) {
+        mega.classList.add("is-drill");
+        if (backBtn) backBtn.hidden = false;
+        if (titleEl) titleEl.textContent = name;
+        panel.querySelector(".mega__panel-title")?.focus?.();
+      }
     }
-    if (cats[0]) activate(cats[0]);
+
+    if (catsHost) {
+      catsHost.addEventListener("mouseover", (e) => {
+        if (!isDesktopMega()) return;
+        const catBtn = e.target.closest("[data-mega-cat]");
+        if (catBtn && catsHost.contains(catBtn)) activate(catBtn, false);
+      });
+      catsHost.addEventListener("focusin", (e) => {
+        if (!isDesktopMega()) return;
+        const catBtn = e.target.closest("[data-mega-cat]");
+        if (catBtn) activate(catBtn, false);
+      });
+      catsHost.addEventListener("click", (e) => {
+        const catBtn = e.target.closest("[data-mega-cat]");
+        if (!catBtn) return;
+        e.preventDefault();
+        activate(catBtn, true);
+      });
+      catsHost.addEventListener("keydown", (e) => {
+        const catBtn = e.target.closest("[data-mega-cat]");
+        if (!catBtn) return;
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          activate(catBtn, true);
+        }
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          const items = Array.from(catsHost.querySelectorAll("[data-mega-cat]"));
+          const idx = items.indexOf(catBtn);
+          const next = e.key === "ArrowDown" ? items[idx + 1] : items[idx - 1];
+          if (next) {
+            next.focus();
+            if (isDesktopMega()) activate(next, false);
+          }
+        }
+      });
+    }
+
+    const first = mega.querySelector("[data-mega-cat]");
+    if (first) activate(first, false);
   }
 
   function bindMobileMenu() {
@@ -263,27 +396,27 @@
     });
   }
 
+  function topLevelCategories(categories) {
+    return categories
+      .filter((c) => !c.parentId)
+      .slice()
+      .sort((a, b) => a.sortOrder - b.sortOrder);
+  }
+
   async function populateHeaderData() {
     const { categories, applications } = await MamyrData.loadMany(["categories", "applications"]);
     global.__mamyrApps = applications;
+    global.__mamyrCategories = categories;
     const megaCats = document.querySelector("[data-mega-cats]");
     if (megaCats) {
-      megaCats.innerHTML = categories
-        .slice()
-        .sort((a, b) => a.sortOrder - b.sortOrder)
+      megaCats.innerHTML = topLevelCategories(categories)
         .map(
           (c) =>
-            `<button type="button" class="mega__cat" data-mega-cat="${c.slug}"><span>${MamyrI18n.localized(
-              c,
-              "name"
-            )}</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>`
+            `<button type="button" class="mega__cat" data-mega-cat="${c.slug}" aria-current="false">
+            <span>${MamyrI18n.localized(c, "name")}</span>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+          </button>`
         )
-        .join("");
-    }
-    const mobileCats = document.querySelector("[data-mobile-cats]");
-    if (mobileCats) {
-      mobileCats.innerHTML = categories
-        .map((c) => `<a href="category.html?id=${c.slug}" data-mobile-close-link>${MamyrI18n.localized(c, "name")}</a>`)
         .join("");
     }
     bindMegaMenu();
