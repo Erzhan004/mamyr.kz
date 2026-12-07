@@ -1,0 +1,36 @@
+.app-hero {
+  margin: 0 0 var(--space-8);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+  max-height: 22rem;
+}
+
+.app-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 22rem;
+  object-fit: cover;
+}
+
+.page-head__meta {
+  margin-top: var(--space-3);
+  color: var(--color-text-secondary);
+  max-width: 52ch;
+}
+
+/* Category cards on application page stay opaque over white page bg */
+[data-app-categories] .card-category {
+  background: var(--color-bg);
+}
+
+[data-app-categories] .card-category__media {
+  background: #fff;
+}
+
+[data-app-categories] .card-category__media img {
+  object-fit: contain;
+  padding: var(--space-4);
+}

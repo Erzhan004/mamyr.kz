@@ -1,0 +1,85 @@
+<header class="site-header" id="site-header">
+  <div class="demo-banner"><strong>Демонстрационный мокап.</strong> Цены и наличие — демонстрационные. Заявки не отправляются в CRM.</div>
+  <div class="mobile-top container">
+    <button type="button" class="city-trigger" data-open-city><svg class="icon icon--sm"><use href="#i-pin"></use></svg> <span data-city-label>Выберите город</span></button>
+    <div class="lang-switch" role="group" aria-label="Язык">
+      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" data-lang="kz" aria-pressed="false">KZ</button>
+    </div>
+  </div>
+  <div class="header-utility"><div class="container header-utility__inner">
+    <div class="header-utility__left">
+      <button type="button" class="city-trigger" data-open-city><svg class="icon icon--sm"><use href="#i-pin"></use></svg> <span data-city-label>Выберите город</span></button>
+      <a href="delivery.html" data-i18n="nav.delivery">Доставка</a>
+      <a href="contacts.html" data-i18n="nav.contacts">Контакты и филиалы</a>
+    </div>
+    <div class="header-utility__right">
+      <div class="lang-switch">
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="kz">KZ</button>
+      </div>
+    </div>
+  </div></div>
+  <div class="header-main"><div class="container header-main__inner">
+    <a class="logo" href="index.html" aria-label="МАМЫР"><img src="assets/images/logo-mamyr.png" alt="МАМЫР" width="120" height="36" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'"><span class="logo__text" style="display:none">МАМЫР</span></a>
+    <div class="header-catalog-wrap" data-mega-wrap>
+      <button type="button" class="catalog-btn" data-mega-toggle aria-expanded="false" aria-controls="mega-menu" aria-haspopup="dialog">
+        <span class="catalog-btn__icon catalog-btn__icon--menu" aria-hidden="true"><svg class="icon"><use href="#i-menu"></use></svg></span>
+        <span class="catalog-btn__icon catalog-btn__icon--close" aria-hidden="true"><svg class="icon"><use href="#i-close"></use></svg></span>
+        <span class="catalog-btn__label" data-i18n="nav.catalog">Каталог</span>
+        <span class="catalog-btn__chevron" aria-hidden="true"><svg class="icon icon--sm"><use href="#i-chevron-down"></use></svg></span>
+      </button>
+      <div class="mega" id="mega-menu" role="dialog" aria-modal="true" aria-labelledby="mega-title" hidden>
+        <div class="mega__toolbar">
+          <button type="button" class="mega__back" data-mega-back hidden>
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+            <span>Назад</span>
+          </button>
+          <strong class="mega__title" id="mega-title" data-mega-title>Каталог продукции</strong>
+          <button type="button" class="btn btn--icon mega__close" data-mega-close aria-label="Закрыть">
+            <svg class="icon"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <div class="mega__tools">
+          <a class="mega__all-products" href="catalog.html">Все товары</a>
+        </div>
+        <div class="mega__body">
+          <div class="container mega__inner">
+            <div class="mega__cats" data-mega-cats></div>
+            <div class="mega__panel" data-mega-panel></div>
+          </div>
+        </div>
+        <div class="mega__footer">
+          <div class="container">
+            <a class="mega__full-catalog" href="catalog.html">Перейти в полный каталог</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header-search" data-search-root>
+      <form role="search" action="search.html"><div class="input-group"><span class="input-group__icon"><svg class="icon"><use href="#i-search"></use></svg></span>
+      <input class="input" type="search" name="q" aria-label="Поиск по каталогу" data-search-input data-i18n-placeholder="search.placeholder" placeholder="Поиск по каталогу" autocomplete="off"></div><button class="btn btn--primary header-search__submit" type="submit">Найти</button></form>
+      <div class="search-suggest" data-search-suggest></div>
+    </div>
+    <div class="header-actions">
+      <div class="header-contacts">
+        <a class="header-contacts__phone" href="tel:+77087088811">+7 (708) 708 88 11</a>
+        <a class="header-contacts__wa" href="https://wa.me/77087088811" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <a class="btn btn--icon" href="tel:+77087088811" aria-label="Позвонить" style="display:inline-flex"><svg class="icon"><use href="#i-phone"></use></svg></a>
+      <button type="button" class="btn btn--icon" data-mobile-open aria-label="Меню" style="display:inline-flex"><svg class="icon"><use href="#i-menu"></use></svg></button>
+    </div>
+  </div></div>
+  <div class="header-search-mobile" data-search-root>
+    <form role="search" action="search.html"><div class="input-group"><span class="input-group__icon"><svg class="icon"><use href="#i-search"></use></svg></span>
+    <input class="input" type="search" name="q" data-search-input aria-label="Поиск по каталогу" placeholder="Поиск по каталогу" autocomplete="off"></div></form>
+    <div class="search-suggest" data-search-suggest></div>
+  </div>
+  <nav class="header-nav" aria-label="Основная навигация"><div class="container"><ul class="header-nav__list">
+    <li><a class="header-nav__link" href="applications.html" data-nav="applications" data-i18n="nav.applications">Области применения</a></li>
+    <li><a class="header-nav__link" href="brands.html" data-nav="brands" data-i18n="nav.brands">Производители</a></li>
+    <li><a class="header-nav__link" href="about.html" data-nav="about" data-i18n="nav.about">О компании</a></li>
+    <li><a class="header-nav__link" href="contacts.html" data-nav="contacts" data-i18n="nav.contacts">Контакты</a></li>
+    <li><a class="header-nav__link header-nav__link--service" href="calculator.html" data-nav="calculator" data-i18n="nav.calculator">Калькулятор Изоспан</a></li>
+  </ul></div></nav>
+</header>

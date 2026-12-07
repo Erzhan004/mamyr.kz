@@ -1,0 +1,246 @@
+/* Contacts — city accordion directory */
+
+.contacts-page .page-head {
+  padding-block: var(--space-4) var(--space-3);
+}
+
+.contacts-page .page-head h1 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.15;
+}
+
+.contacts-center {
+  padding-block: var(--space-4);
+}
+
+.contacts-center .section__head {
+  margin-bottom: var(--space-4);
+}
+
+.contacts-center h2 {
+  font-size: clamp(1.75rem, 2.9vw, 2.25rem);
+}
+
+.contacts-center .cluster {
+  gap: var(--space-2);
+}
+
+.contacts-center .btn {
+  min-height: 2.75rem;
+  padding: 0.625rem 1rem;
+}
+
+.contacts-center .link {
+  font-size: 1.05rem;
+}
+
+@media (max-width: 767px) {
+  .contacts-page .page-head h1 {
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+  }
+
+  .contacts-center h2 {
+    font-size: clamp(1.5rem, 6.5vw, 1.9rem);
+  }
+}
+
+.contacts-branches__head {
+  margin-bottom: var(--space-5);
+}
+
+.contacts-branches__head h2 {
+  margin: 0;
+  color: var(--color-primary);
+}
+
+.contacts-branches__sub {
+  margin-top: var(--space-2);
+  font-size: var(--text-secondary);
+  color: var(--color-text-secondary);
+}
+
+.city-accordion {
+  border-top: 1px solid var(--color-border);
+}
+
+.city-accordion__item {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.city-accordion__item.is-open {
+  background: #f3f5f1;
+}
+
+.city-accordion__trigger {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 4.25rem;
+  padding: 0.875rem 0.25rem;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  color: var(--color-primary);
+  font-size: clamp(1.125rem, 1.6vw, 1.25rem);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.city-accordion__trigger:hover {
+  background: rgba(18, 61, 46, 0.03);
+}
+
+.city-accordion__item.is-open .city-accordion__trigger:hover {
+  background: transparent;
+}
+
+.city-accordion__trigger:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.city-accordion__city {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.city-accordion__city .icon {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-primary);
+}
+
+.city-accordion__chevron {
+  flex-shrink: 0;
+  display: inline-flex;
+  transition: transform var(--duration-fast) var(--ease);
+}
+
+.city-accordion__item.is-open .city-accordion__chevron {
+  transform: rotate(180deg);
+}
+
+.city-accordion__panel {
+  display: none;
+  padding: 0 0.25rem var(--space-5);
+}
+
+.city-accordion__item.is-open .city-accordion__panel {
+  display: block;
+}
+
+.city-accordion__branch + .city-accordion__branch {
+  margin-top: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.city-accordion__branch-name {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+}
+
+.city-accordion__grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .city-accordion__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+}
+
+.city-accordion__stack {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.city-accordion__field {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.city-accordion__label {
+  font-size: var(--text-caption);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+}
+
+.city-accordion__value {
+  font-size: var(--text-body);
+  line-height: 1.5;
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+
+.city-accordion__value a {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.city-accordion__value a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.city-accordion__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.city-accordion__call {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.875rem;
+  padding: 0.625rem 1.125rem;
+  border-radius: 6px;
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  font-size: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.city-accordion__call:hover {
+  background: var(--color-primary-hover);
+}
+
+.city-accordion__call .icon {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.city-accordion__route {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  font-size: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+}
+
+.city-accordion__route:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.city-accordion__route .icon {
+  width: 1rem;
+  height: 1rem;
+}

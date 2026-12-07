@@ -175,7 +175,7 @@
 </section>
 <div class="facts-strip">
   <div class="facts-strip__item"><strong class="facts-strip__value">1996</strong><span class="facts-strip__label" data-i18n="common.from1996">На рынке с 1996 года</span></div>
-  <div class="facts-strip__item"><strong class="facts-strip__value">11</strong><span class="facts-strip__label" data-i18n="common.cities11">городов присутствия</span></div>
+  <div class="facts-strip__item"><strong class="facts-strip__value">10</strong><span class="facts-strip__label" data-i18n="common.cities11">городов присутствия</span></div>
   <div class="facts-strip__item"><strong class="facts-strip__value">KZ</strong><span class="facts-strip__label" data-i18n="common.deliveryKZ">Поставка по Казахстану</span></div>
 </div>
 <section class="section section--tight">
@@ -185,12 +185,65 @@
   </div>
   <div class="grid grid-4" data-home-brands></div>
 </section>
-<section class="section section--tight">
-  <div class="section__head">
-    <h2 data-i18n="home.branchesTitle">Филиалы МАМЫР</h2>
-    <a class="link" href="contacts.html">Адреса и контакты →</a>
+<section class="map-section" aria-labelledby="map-section-title">
+  <div class="map-section__layout">
+    <!-- Left: text -->
+    <div class="map-section__intro">
+      <p class="map-section__eyebrow">Филиалы МАМЫР</p>
+      <h2 id="map-section-title">Работаем по всему Казахстану</h2>
+      <p class="map-section__desc">МАМЫР представлен в 10 городах Казахстана. Нажмите на маркер, чтобы увидеть контактную информацию филиала.</p>
+      <div class="map-section__stats">
+        <div class="map-section__stat"><strong>10</strong><span>городов</span></div>
+        <div class="map-section__stat"><strong>Склад</strong><span>в каждом городе</span></div>
+        <div class="map-section__stat"><strong>KZ</strong><span>поставки по РК</span></div>
+      </div>
+      <a class="map-section__link" href="contacts.html">Все контакты →</a>
+
+      <!-- Branch info card (populated by JS) -->
+      <div class="map-card" id="map-card" hidden>
+        <div class="map-card__city" id="map-card-city"></div>
+        <div class="map-card__address" id="map-card-address"></div>
+        <div class="map-card__contacts">
+          <a class="map-card__phone" id="map-card-phone" href="#"></a>
+          <a class="map-card__email" id="map-card-email" href="#"></a>
+        </div>
+        <div class="map-card__actions">
+          <a class="map-card__call" id="map-card-call" href="#">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+            Позвонить
+          </a>
+          <a class="map-card__more" id="map-card-more" href="#">Подробнее →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: geographic SVG map (built offline from geoBoundaries + d3-geo) -->
+    <div class="map-section__map" role="region" aria-label="Карта филиалов МАМЫР в Казахстане">
+      <div class="map-section__svg-host" id="kz-map-host" data-map-src="assets/images/map/kazakhstan.svg">
+        <p class="map-section__svg-fallback">Загрузка карты…</p>
+      </div>
+
+      <!-- Mobile city list -->
+      <div class="map-city-list" id="map-city-list" aria-label="Список городов"></div>
+
+      <!-- Mobile card (below map) -->
+      <div class="map-card map-card--mobile" id="map-card-mobile" hidden>
+        <div class="map-card__city" id="map-card-mobile-city"></div>
+        <div class="map-card__address" id="map-card-mobile-address"></div>
+        <div class="map-card__contacts">
+          <a class="map-card__phone" id="map-card-mobile-phone" href="#"></a>
+          <a class="map-card__email" id="map-card-mobile-email" href="#"></a>
+        </div>
+        <div class="map-card__actions">
+          <a class="map-card__call" id="map-card-mobile-call" href="#">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+            Позвонить
+          </a>
+          <a class="map-card__more" id="map-card-mobile-more" href="#">Подробнее →</a>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="branches-preview" data-home-cities></div>
 </section>
 <section class="help-strip">
   <div>

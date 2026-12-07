@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-label="Монтаж изоляционных материалов">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8EEE9"/>
+      <stop offset="100%" stop-color="#D5DDD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="480" fill="url(#sky)"/>
+  <rect x="80" y="60" width="40" height="360" fill="#6B5A4A"/>
+  <rect x="120" y="80" width="120" height="320" fill="#C4B59A"/>
+  <rect x="240" y="100" width="160" height="280" fill="#8B7355"/>
+  <rect x="400" y="90" width="28" height="300" fill="#DDE2DC"/>
+  <rect x="428" y="70" width="36" height="340" fill="#5E6963"/>
+  <rect x="464" y="110" width="200" height="260" fill="#E8D36A" opacity="0.85"/>
+  <rect x="664" y="90" width="24" height="300" fill="#DDE2DC"/>
+  <rect x="688" y="60" width="48" height="360" fill="#123D2E"/>
+  <text x="480" y="450" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="20" fill="#5E6963">Схема слоёв изоляции · демонстрационное изображение</text>
+</svg>

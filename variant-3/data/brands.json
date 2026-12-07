@@ -1,0 +1,128 @@
+[
+  {
+    "id": "technonicol",
+    "slug": "technonicol",
+    "name": "TECHNONICOL",
+    "nameRu": "ТЕХНОНИКОЛЬ",
+    "shortRu": "Каменная вата, XPS и материалы для кровли и фундамента.",
+    "shortKz": "Тас мақта, XPS және шатыр мен іргетасқа арналған материалдар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3ETECHNONICOL%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "penoplex",
+    "slug": "penoplex",
+    "name": "PENOPLEX",
+    "nameRu": "ПЕНОПЛЭКС",
+    "shortRu": "Плиты из экструзионного пенополистирола.",
+    "shortKz": "Экструзиялық көбікполистиролдан жасалған тақталар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EPENOPLEX%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "ursa",
+    "slug": "ursa",
+    "name": "URSA",
+    "nameRu": "УРСА",
+    "shortRu": "Минеральная изоляция для скатных крыш, стен и перегородок.",
+    "shortKz": "Көлбеу шатырларға, қабырғалар мен қалқаларға арналған минералды оқшаулағыштар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EURSA%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "knauf",
+    "slug": "knauf",
+    "name": "KNAUF Insulation",
+    "nameRu": "КНАУФ Инсулейшн",
+    "shortRu": "Минеральная тепло- и звукоизоляция.",
+    "shortKz": "Жылу мен дыбысты оқшаулауға арналған минералды материалдар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EKNAUF%20Insulation%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "baswool",
+    "slug": "baswool",
+    "name": "BASWOOL",
+    "nameRu": "БАСВУЛ",
+    "shortRu": "Плиты из каменной ваты для разных конструкций здания.",
+    "shortKz": "Ғимараттың түрлі құрылымдарына арналған тас мақта тақталары.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EBASWOOL%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "isospan",
+    "slug": "isospan",
+    "name": "Изоспан",
+    "nameRu": "Изоспан",
+    "shortRu": "Строительные мембраны, пароизоляция и соединительные ленты.",
+    "shortKz": "Құрылыс мембраналары, бу тосқауылдары мен жалғағыш таспалар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3E%D0%98%D0%B7%D0%BE%D1%81%D0%BF%D0%B0%D0%BD%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "izoterm",
+    "slug": "izoterm",
+    "name": "IZOTERM",
+    "nameRu": "Изотерм",
+    "shortRu": "Волокнистые материалы для строительной и технической изоляции.",
+    "shortKz": "Құрылыс және техникалық оқшаулауға арналған талшықты материалдар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EIZOTERM%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "ecover",
+    "slug": "ecover",
+    "name": "ECOVER",
+    "nameRu": "ЭКОВЕР",
+    "shortRu": "Минеральные плиты на основе каменных волокон.",
+    "shortKz": "Тас талшығынан жасалған минералды тақталар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EECOVER%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "misot-flex",
+    "slug": "misot-flex",
+    "name": "Misot-Flex",
+    "nameRu": "Мисот-Флекс",
+    "shortRu": "Эластомерная изоляция для труб и воздуховодов.",
+    "shortKz": "Құбырлар мен ауа арналарына арналған эластомер оқшаулағыштары.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EMisot-Flex%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "armacell",
+    "slug": "armacell",
+    "name": "Armacell",
+    "nameRu": "Армаселл",
+    "shortRu": "Гибкая техническая изоляция семейства ArmaFlex.",
+    "shortKz": "ArmaFlex топтамасының иілгіш техникалық оқшаулағыштары.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EArmacell%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "lewod",
+    "slug": "lewod",
+    "name": "Lewod",
+    "nameRu": "Левод",
+    "shortRu": "Механический крепёж для теплоизоляции.",
+    "shortKz": "Жылу оқшаулағыштарға арналған механикалық бекіткіштер.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3ELewod%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "isover",
+    "slug": "isover",
+    "name": "ISOVER",
+    "nameRu": "Изовер",
+    "shortRu": "Минеральная вата для тепло- и звукоизоляции зданий.",
+    "shortKz": "Ғимараттардың жылуы мен дыбысын оқшаулауға арналған минералды мақта.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3EISOVER%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "izodom",
+    "slug": "izodom",
+    "name": "Изодом",
+    "nameRu": "Изодом",
+    "shortRu": "Рулонные материалы из вспененного полиэтилена.",
+    "shortKz": "Көбіктендірілген полиэтиленнен жасалған орам материалдар.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3E%D0%98%D0%B7%D0%BE%D0%B4%D0%BE%D0%BC%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": "agrotex",
+    "slug": "agrotex",
+    "name": "Агротекс",
+    "nameRu": "Агротекс",
+    "shortRu": "Нетканые укрывные и мульчирующие материалы.",
+    "shortKz": "Өсімдіктерді жабуға және топырақты мульчалауға арналған тоқыма емес төсемдер.",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%2270%22%20viewBox%3D%220%200%20220%2070%22%3E%3Crect%20width%3D%22220%22%20height%3D%2270%22%20rx%3D%228%22%20fill%3D%22%23f3f5f7%22%2F%3E%3Ctext%20x%3D%22110%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2221%22%20fill%3D%22%2318384b%22%3E%D0%90%D0%B3%D1%80%D0%BE%D1%82%D0%B5%D0%BA%D1%81%3C%2Ftext%3E%3C%2Fsvg%3E"
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "source": "Projected with d3-geo geoConicConformal from geoBoundaries KAZ ADM0 (rewound)",
+  "license": "ODbL 1.0 — see data/geo/LICENSE.md",
+  "projection": {
+    "type": "geoConicConformal",
+    "parallels": [
+      47,
+      54
+    ],
+    "rotate": [
+      -70,
+      0
+    ],
+    "width": 960,
+    "height": 520,
+    "padding": [
+      16,
+      16,
+      28,
+      16
+    ]
+  },
+  "cities": [
+    {
+      "id": "almaty",
+      "nameRu": "Алматы",
+      "nameKz": "Алматы",
+      "lon": 76.8897,
+      "lat": 43.2389,
+      "x": 707.2,
+      "y": 399.2
+    },
+    {
+      "id": "astana",
+      "nameRu": "Астана",
+      "nameKz": "Астана",
+      "lon": 71.4491,
+      "lat": 51.1694,
+      "x": 574.8,
+      "y": 152.3
+    },
+    {
+      "id": "shymkent",
+      "nameRu": "Шымкент",
+      "nameKz": "Шымкент",
+      "lon": 69.5901,
+      "lat": 42.3417,
+      "x": 536,
+      "y": 435.5
+    },
+    {
+      "id": "aktau",
+      "nameRu": "Актау",
+      "nameKz": "Ақтау",
+      "lon": 51.1975,
+      "lat": 43.6532,
+      "x": 112.7,
+      "y": 338.2
+    },
+    {
+      "id": "aktobe",
+      "nameRu": "Актобе",
+      "nameKz": "Ақтөбе",
+      "lon": 57.167,
+      "lat": 50.2839,
+      "x": 285,
+      "y": 158.3
+    },
+    {
+      "id": "atyrau",
+      "nameRu": "Атырау",
+      "nameKz": "Атырау",
+      "lon": 51.9238,
+      "lat": 47.0945,
+      "x": 155.7,
+      "y": 235.2
+    },
+    {
+      "id": "karaganda",
+      "nameRu": "Караганда",
+      "nameKz": "Қарағанды",
+      "lon": 73.0855,
+      "lat": 49.8064,
+      "x": 609.4,
+      "y": 194.9
+    },
+    {
+      "id": "kostanay",
+      "nameRu": "Костанай",
+      "nameKz": "Қостанай",
+      "lon": 63.6246,
+      "lat": 53.2144,
+      "x": 423.8,
+      "y": 82
+    },
+    {
+      "id": "uralsk",
+      "nameRu": "Уральск",
+      "nameKz": "Орал",
+      "lon": 51.3725,
+      "lat": 51.2225,
+      "x": 176.9,
+      "y": 104.4
+    },
+    {
+      "id": "ust-kamenogorsk",
+      "nameRu": "Усть-Каменогорск",
+      "nameKz": "Өскемен",
+      "lon": 82.6059,
+      "lat": 49.9714,
+      "x": 803.6,
+      "y": 169
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#F4F5F1"/>
+  <rect x="120" y="110" width="400" height="240" rx="8" fill="#4A4A4A"/>
+  <text x="320" y="250" text-anchor="middle" font-family="Noto Sans, Arial, sans-serif" font-size="26" fill="#202B26">Каучук</text>
+</svg>

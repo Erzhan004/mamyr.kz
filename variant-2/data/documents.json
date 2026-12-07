@@ -1,0 +1,110 @@
+[
+  {
+    "id": "demo-cert-1",
+    "nameRu": "ТЕХНОБЛОК СТАНДАРТ — образец сертификата",
+    "nameKz": "ТЕХНОБЛОК СТАНДАРТ — сертификат үлгісі",
+    "brandId": "technonicol",
+    "categoryId": "stone-wool",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "180 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-2",
+    "nameRu": "ПЕНОПЛЭКС КОМФОРТ — образец сертификата",
+    "nameKz": "ПЕНОПЛЭКС КОМФОРТ — сертификат үлгісі",
+    "brandId": "penoplex",
+    "categoryId": "xps",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "203 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-3",
+    "nameRu": "URSA GEO — образец сертификата",
+    "nameKz": "URSA GEO — сертификат үлгісі",
+    "brandId": "ursa",
+    "categoryId": "glass-wool",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "226 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-4",
+    "nameRu": "BASWOOL ЛАЙТ — образец сертификата",
+    "nameKz": "BASWOOL ЛАЙТ — сертификат үлгісі",
+    "brandId": "baswool",
+    "categoryId": "stone-wool",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "249 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-5",
+    "nameRu": "ИЗОСПАН AM — образец сертификата",
+    "nameKz": "ИЗОСПАН AM — сертификат үлгісі",
+    "brandId": "isospan",
+    "categoryId": "vapor-barrier",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "272 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-6",
+    "nameRu": "Misot-Flex — образец сертификата",
+    "nameKz": "Misot-Flex — сертификат үлгісі",
+    "brandId": "misot-flex",
+    "categoryId": "rubber-insulation",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "295 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-7",
+    "nameRu": "IZOTERM RW — образец сертификата",
+    "nameKz": "IZOTERM RW — сертификат үлгісі",
+    "brandId": "izoterm",
+    "categoryId": "technical-insulation",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "318 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-8",
+    "nameRu": "LEWOD DL10P — образец сертификата",
+    "nameKz": "LEWOD DL10P — сертификат үлгісі",
+    "brandId": "lewod",
+    "categoryId": "fasteners",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "341 KB",
+    "fileUrl": "#",
+    "demo": true
+  },
+  {
+    "id": "demo-cert-9",
+    "nameRu": "ИЗОСПАН ГЕО — образец сертификата",
+    "nameKz": "ИЗОСПАН ГЕО — сертификат үлгісі",
+    "brandId": "isospan",
+    "categoryId": "geotextile",
+    "typeRu": "Сертификат соответствия (образец)",
+    "typeKz": "Сәйкестік сертификаты (үлгі)",
+    "fileSize": "364 KB",
+    "fileUrl": "#",
+    "demo": true
+  }
+]

@@ -1,0 +1,42 @@
+<header class="site-header" id="site-header">
+  <div class="demo-banner"><strong>Демонстрационный мокап.</strong> Цены и наличие — демонстрационные.</div>
+  <div class="header-utility"><div class="container header-utility__inner">
+    <button type="button" class="city-trigger" data-open-city><svg class="icon icon--sm"><use href="#i-pin"></use></svg><span data-city-label>Выберите город</span></button>
+    <div class="header-utility__right">
+      <a class="header-utility__phone" href="tel:+77087088811">+7 (708) 708 88 11</a>
+      <div class="lang-switch" role="group" aria-label="Язык"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="kz">KZ</button></div>
+    </div>
+  </div></div>
+  <div class="header-main"><div class="container header-main__inner">
+    <a class="logo" href="index.html" aria-label="МАМЫР"><img src="assets/images/logo-mamyr.png" alt="МАМЫР" width="120" height="36" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="logo__text" hidden>МАМЫР</span></a>
+    <nav class="header-nav" aria-label="Основная навигация"><ul class="header-nav__list">
+      <li class="header-catalog-wrap" data-mega-wrap>
+        <button type="button" class="catalog-btn header-nav__link" data-mega-toggle data-nav="catalog" aria-expanded="false" aria-controls="mega-menu">
+          <span data-i18n="nav.catalog">Каталог</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+        </button>
+        <div class="mega" id="mega-menu" role="dialog" aria-modal="true" aria-labelledby="mega-title" hidden>
+          <div class="mega__toolbar"><button type="button" class="mega__back" data-mega-back hidden><svg class="icon icon--sm"><use href="#i-arrow-left"></use></svg>Назад</button><strong class="mega__title" id="mega-title" data-mega-title>Каталог продукции</strong><button type="button" class="btn btn--icon mega__close" data-mega-close aria-label="Закрыть"><svg class="icon"><use href="#i-close"></use></svg></button></div>
+          <div class="mega__tools"><a class="mega__all-products" href="catalog.html">Все товары</a></div>
+          <div class="mega__body"><div class="container mega__inner"><div class="mega__cats" data-mega-cats></div><div class="mega__panel" data-mega-panel></div></div></div>
+          <div class="mega__footer"><div class="container"><a class="mega__full-catalog" href="catalog.html">Перейти в полный каталог</a></div></div>
+        </div>
+      </li>
+      <li><a class="header-nav__link" href="applications.html" data-nav="applications" data-i18n="nav.applications">Области применения</a></li>
+      <li><a class="header-nav__link" href="brands.html" data-nav="brands" data-i18n="nav.brands">Производители</a></li>
+      <li><a class="header-nav__link" href="about.html" data-nav="about" data-i18n="nav.about">О компании</a></li>
+      <li><a class="header-nav__link" href="contacts.html" data-nav="contacts" data-i18n="nav.contacts">Контакты</a></li>
+      <li class="services-nav"><button type="button" class="header-nav__link services-nav__toggle">Сервисы <svg class="icon icon--sm"><use href="#i-chevron-down"></use></svg></button><div class="services-nav__menu"><a href="calculator.html">Калькулятор Изоспан</a><a href="delivery.html">Доставка</a><a href="certificates.html">Сертификаты</a></div></li>
+    </ul></nav>
+    <div class="header-search" data-search-root>
+      <form role="search" action="search.html"><div class="input-group"><span class="input-group__icon"><svg class="icon"><use href="#i-search"></use></svg></span><input class="input" type="search" name="q" aria-label="Поиск по каталогу" data-search-input placeholder="Поиск" autocomplete="off"></div></form>
+      <div class="search-suggest" data-search-suggest></div>
+    </div>
+    <div class="header-actions">
+      <button type="button" class="header-search-toggle btn btn--icon" data-search-toggle aria-label="Открыть поиск"><svg class="icon"><use href="#i-search"></use></svg></button>
+      <a class="btn btn--icon header-phone-mobile" href="tel:+77087088811" aria-label="Позвонить"><svg class="icon"><use href="#i-phone"></use></svg></a>
+      <button type="button" class="btn btn--icon" data-mobile-open aria-label="Меню"><svg class="icon"><use href="#i-menu"></use></svg></button>
+    </div>
+  </div></div>
+  <div class="mobile-top container"><button type="button" class="city-trigger" data-open-city><svg class="icon icon--sm"><use href="#i-pin"></use></svg><span data-city-label>Выберите город</span></button><div class="lang-switch"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="kz">KZ</button></div></div>
+  <div class="header-search-mobile" data-search-root><form role="search" action="search.html"><div class="input-group"><span class="input-group__icon"><svg class="icon"><use href="#i-search"></use></svg></span><input class="input" type="search" name="q" data-search-input aria-label="Поиск по каталогу" placeholder="Поиск по каталогу" autocomplete="off"></div></form><div class="search-suggest" data-search-suggest></div></div>
+</header>

@@ -10,8 +10,166 @@
     return `<a class="btn btn--secondary btn--sm" href="${doc.fileUrl}">${MamyrI18n.t("actions.download", "Скачать")}</a>`;
   }
 
+  const MAP_CITY_ORDER = [
+    "almaty",
+    "astana",
+    "shymkent",
+    "aktau",
+    "aktobe",
+    "atyrau",
+    "karaganda",
+    "kostanay",
+    "uralsk",
+    "ust-kamenogorsk",
+  ];
+
+  async function loadKazakhstanMap(host) {
+    const src = host.dataset.mapSrc || "assets/images/map/kazakhstan.svg";
+    const res = await fetch(src);
+    if (!res.ok) throw new Error(`Map SVG failed: ${res.status}`);
+    const text = (await res.text()).replace(/<\?xml[\s\S]*?\?>/i, "").trim();
+    host.innerHTML = text;
+    return host.querySelector("#kz-map, svg");
+  }
+
+  function initBranchMap(svg, branches, citiesData) {
+    const cityList = document.getElementById("map-city-list");
+    if (!svg) return;
+
+    const card = document.getElementById("map-card");
+    const cardCity = document.getElementById("map-card-city");
+    const cardAddr = document.getElementById("map-card-address");
+    const cardPhone = document.getElementById("map-card-phone");
+    const cardEmail = document.getElementById("map-card-email");
+    const cardCall = document.getElementById("map-card-call");
+    const cardMore = document.getElementById("map-card-more");
+
+    const mCard = document.getElementById("map-card-mobile");
+    const mCardCity = document.getElementById("map-card-mobile-city");
+    const mCardAddr = document.getElementById("map-card-mobile-address");
+    const mCardPhone = document.getElementById("map-card-mobile-phone");
+    const mCardEmail = document.getElementById("map-card-mobile-email");
+    const mCardCall = document.getElementById("map-card-mobile-call");
+    const mCardMore = document.getElementById("map-card-mobile-more");
+
+    const citiesById = {};
+    (citiesData || []).forEach((c) => {
+      citiesById[c.id] = c;
+    });
+    const branchById = {};
+    (branches || []).forEach((b) => {
+      branchById[b.cityId || b.id] = b;
+    });
+
+    let activeId = null;
+    const markerEls = {};
+
+    function cityName(cityId) {
+      return MamyrI18n.localized(citiesById[cityId] || { nameRu: cityId, nameKz: cityId }, "name");
+    }
+
+    function syncMarkerLabels() {
+      Object.entries(markerEls).forEach(([id, el]) => {
+        const name = cityName(id);
+        el.setAttribute("aria-label", name);
+        const label = el.querySelector(".kz-marker__label");
+        if (label) label.textContent = name;
+      });
+    }
+
+    function fillCard(cityId) {
+      const branch = branchById[cityId];
+      if (!branch) return;
+      const name = cityName(cityId);
+      const address = MamyrI18n.localized(branch, "address") || "";
+      const phone = branch.phone || "";
+      const tel = phone.replace(/\D/g, "");
+      const email = branch.email || "";
+      const moreHref = `contacts.html?city=${cityId}`;
+
+      function apply(cCity, cAddr, cPhone, cEmail, cCall, cMore, cRoot) {
+        if (!cRoot) return;
+        if (cCity) cCity.textContent = name;
+        if (cAddr) cAddr.textContent = address;
+        if (cPhone) {
+          cPhone.textContent = phone;
+          cPhone.href = `tel:+${tel}`;
+        }
+        if (cEmail) {
+          cEmail.textContent = email;
+          cEmail.href = `mailto:${email}`;
+        }
+        if (cCall) cCall.href = `tel:+${tel}`;
+        if (cMore) cMore.href = moreHref;
+        cRoot.hidden = false;
+      }
+
+      apply(cardCity, cardAddr, cardPhone, cardEmail, cardCall, cardMore, card);
+      apply(mCardCity, mCardAddr, mCardPhone, mCardEmail, mCardCall, mCardMore, mCard);
+    }
+
+    function activateCity(cityId) {
+      if (!branchById[cityId]) return;
+      if (activeId && markerEls[activeId]) markerEls[activeId].classList.remove("is-active");
+      if (cityList) {
+        cityList.querySelectorAll(".map-city-list__btn").forEach((b) => {
+          b.classList.toggle("is-active", b.dataset.cityId === cityId);
+        });
+      }
+      activeId = cityId;
+      if (markerEls[cityId]) markerEls[cityId].classList.add("is-active");
+      fillCard(cityId);
+      if (window.innerWidth < 1024 && mCard && !mCard.hidden) {
+        mCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    }
+
+    // Markers are baked into the prebuilt geographic SVG
+    svg.querySelectorAll(".kz-marker[data-city-id]").forEach((g) => {
+      const cityId = g.getAttribute("data-city-id");
+      if (!branchById[cityId]) {
+        g.setAttribute("hidden", "");
+        return;
+      }
+      markerEls[cityId] = g;
+      const onActivate = () => activateCity(cityId);
+      g.addEventListener("click", onActivate);
+      g.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          onActivate();
+        }
+      });
+    });
+
+    syncMarkerLabels();
+
+    if (cityList) {
+      cityList.innerHTML = MAP_CITY_ORDER.filter((id) => branchById[id])
+        .map((id) => `<button type="button" class="map-city-list__btn" data-city-id="${id}">${cityName(id)}</button>`)
+        .join("");
+      cityList.addEventListener("click", (e) => {
+        const btn = e.target.closest(".map-city-list__btn");
+        if (btn) activateCity(btn.dataset.cityId);
+      });
+    }
+
+    document.addEventListener("mamyr:langchange", () => {
+      syncMarkerLabels();
+      if (cityList) {
+        cityList.querySelectorAll(".map-city-list__btn").forEach((b) => {
+          b.textContent = cityName(b.dataset.cityId);
+        });
+      }
+      if (activeId) fillCard(activeId);
+    });
+
+    const preferred = (typeof MamyrStore !== "undefined" && MamyrStore.getCityId && MamyrStore.getCityId()) || "astana";
+    activateCity(branchById[preferred] ? preferred : "astana");
+  }
+
   async function home() {
-    const data = await MamyrData.loadMany(["categories", "applications", "brands", "cities"]);
+    const data = await MamyrData.loadMany(["categories", "applications", "brands", "cities", "branches"]);
     const cats = document.querySelector("[data-home-categories]");
     if (cats) {
       cats.innerHTML = data.categories
@@ -25,11 +183,16 @@
     if (apps) apps.innerHTML = data.applications.map(MamyrUI.applicationCard).join("");
     const brands = document.querySelector("[data-home-brands]");
     if (brands) brands.innerHTML = data.brands.slice(0, 8).map(MamyrUI.brandCard).join("");
-    const cities = document.querySelector("[data-home-cities]");
-    if (cities) {
-      cities.innerHTML = data.cities
-        .map((c) => `<a href="contacts.html?city=${c.slug}">${MamyrI18n.localized(c, "name")}</a>`)
-        .join("");
+
+    const mapHost = document.getElementById("kz-map-host");
+    if (mapHost) {
+      try {
+        const svg = await loadKazakhstanMap(mapHost);
+        initBranchMap(svg, data.branches || [], data.cities);
+      } catch (err) {
+        console.error(err);
+        mapHost.innerHTML = '<p class="map-section__svg-fallback">Не удалось загрузить карту. <a href="contacts.html">Контакты филиалов</a></p>';
+      }
     }
   }
 
@@ -438,24 +601,171 @@
 
   async function contactsPage() {
     const data = await MamyrData.loadMany(["branches", "cities"]);
-    const cityFilter = qs("city");
-    const host = document.querySelector("[data-branches-grid]");
-    const citiesMap = Object.fromEntries(data.cities.map((c) => [c.id, c]));
-    let list = data.branches;
-    if (cityFilter) list = list.filter((b) => b.cityId === cityFilter || b.slug.includes(cityFilter));
-    if (host) host.innerHTML = list.map((b) => MamyrUI.branchCard(b, citiesMap[b.cityId])).join("");
-    const chips = document.querySelector("[data-city-chips]");
-    if (chips) {
-      chips.innerHTML = `<a class="chip" href="contacts.html">${MamyrI18n.t("common.all", "Все")}</a>` +
-        data.cities
-          .map(
-            (c) =>
-              `<a class="chip" href="contacts.html?city=${c.slug}" ${cityFilter === c.slug ? 'style="border-color:var(--color-primary)"' : ""}>${MamyrI18n.localized(
-                c,
-                "name"
-              )}</a>`
-          )
-          .join("");
+    const host = document.querySelector("[data-city-accordion]");
+    if (!host) return;
+
+    const cityOrder = [
+      "almaty",
+      "astana",
+      "shymkent",
+      "aktau",
+      "aktobe",
+      "atyrau",
+      "karaganda",
+      "kostanay",
+      "uralsk",
+      "ust-kamenogorsk",
+    ];
+    const cities = data.cities.slice().sort((a, b) => {
+      const ia = cityOrder.indexOf(a.id);
+      const ib = cityOrder.indexOf(b.id);
+      return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+    });
+
+    const branchesByCity = {};
+    data.branches.forEach((branch) => {
+      const key = branch.cityId || branch.id;
+      if (!branchesByCity[key]) branchesByCity[key] = [];
+      branchesByCity[key].push(branch);
+    });
+
+    function field(label, html) {
+      if (!html) return "";
+      return `<div class="city-accordion__field">
+        <span class="city-accordion__label">${label}</span>
+        <div class="city-accordion__value">${html}</div>
+      </div>`;
+    }
+
+    function branchBlock(branch, showName) {
+      const address = MamyrI18n.localized(branch, "address");
+      const hours = MamyrI18n.localized(branch, "hours");
+      const phone = branch.phone || "";
+      const tel = phone.replace(/\D/g, "");
+      const email = branch.email || "";
+      const mapQuery = branch.mapQuery || address;
+      const name = MamyrI18n.localized(branch, "name");
+
+      const addressCol = field(
+        MamyrI18n.t("contacts.address", "Адрес"),
+        address ? `<span>${address}</span>` : ""
+      );
+      const contactCol = [
+        field(
+          MamyrI18n.t("contacts.phone", "Телефон"),
+          phone ? `<a href="tel:+${tel}">${phone}</a>` : ""
+        ),
+        field(
+          MamyrI18n.t("contacts.email", "Email"),
+          email ? `<a href="mailto:${email}">${email}</a>` : ""
+        ),
+      ]
+        .filter(Boolean)
+        .join("");
+      const hoursCol = field(
+        MamyrI18n.t("contacts.hours", "График работы"),
+        hours ? `<span>${hours}</span>` : ""
+      );
+      const cols = [
+        addressCol,
+        contactCol ? `<div class="city-accordion__stack">${contactCol}</div>` : "",
+        hoursCol,
+      ]
+        .filter(Boolean)
+        .join("");
+
+      const actions = `
+        <div class="city-accordion__actions">
+          ${
+            phone
+              ? `<a class="city-accordion__call" href="tel:+${tel}"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>${MamyrI18n.t(
+                  "actions.call",
+                  "Позвонить"
+                )}</a>`
+              : ""
+          }
+          ${
+            mapQuery
+              ? `<a class="city-accordion__route" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                  mapQuery
+                )}" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>${MamyrI18n.t(
+                  "actions.route",
+                  "Построить маршрут"
+                )}</a>`
+              : ""
+          }
+        </div>`;
+
+      return `<div class="city-accordion__branch">
+        ${showName && name ? `<div class="city-accordion__branch-name">${name}</div>` : ""}
+        <div class="city-accordion__grid">${cols}</div>
+        ${actions}
+      </div>`;
+    }
+
+    host.innerHTML = cities
+      .map((city) => {
+        const cityName = MamyrI18n.localized(city, "name");
+        const branches = branchesByCity[city.id] || [];
+        const panelId = `city-panel-${city.slug}`;
+        const showNames = branches.length > 1;
+        return `<div class="city-accordion__item" data-city-id="${city.id}" data-city-slug="${city.slug}" role="listitem">
+          <button type="button" class="city-accordion__trigger" aria-expanded="false" aria-controls="${panelId}">
+            <span class="city-accordion__city">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+              <span>${cityName}</span>
+            </span>
+            <span class="city-accordion__chevron" aria-hidden="true">
+              <svg class="icon"><use href="#i-chevron-down"></use></svg>
+            </span>
+          </button>
+          <div class="city-accordion__panel" id="${panelId}" role="region" aria-label="${cityName}" hidden>
+            ${
+              branches.length
+                ? branches.map((b) => branchBlock(b, showNames)).join("")
+                : `<p class="city-accordion__value">${MamyrI18n.t(
+                    "contacts.noBranch",
+                    "Контактные данные уточняйте в контактном центре"
+                  )}</p>`
+            }
+          </div>
+        </div>`;
+      })
+      .join("");
+
+    function setOpen(item, open) {
+      const btn = item.querySelector(".city-accordion__trigger");
+      const panel = item.querySelector(".city-accordion__panel");
+      item.classList.toggle("is-open", open);
+      if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (panel) panel.hidden = !open;
+    }
+
+    function closeAll(except) {
+      host.querySelectorAll(".city-accordion__item").forEach((item) => {
+        if (item !== except) setOpen(item, false);
+      });
+    }
+
+    host.addEventListener("click", (e) => {
+      const btn = e.target.closest(".city-accordion__trigger");
+      if (!btn || !host.contains(btn)) return;
+      const item = btn.closest(".city-accordion__item");
+      if (!item) return;
+      const willOpen = !item.classList.contains("is-open");
+      closeAll(item);
+      setOpen(item, willOpen);
+    });
+
+    const preferred = MamyrStore.getCityId() || qs("city") || "";
+    if (preferred) {
+      const match = host.querySelector(
+        `.city-accordion__item[data-city-id="${preferred}"], .city-accordion__item[data-city-slug="${preferred}"]`
+      );
+      if (match) {
+        setOpen(match, true);
+        match.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
     }
   }
 

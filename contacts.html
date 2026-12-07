@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/layout.css">
 <link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages/contacts.css">
 <style>@media (min-width:1024px){ .header-actions > .btn--icon { display: none !important; } }</style>
 </head>
 <body data-page="contacts">
@@ -131,11 +132,32 @@
     </div>
   </div>
 </div>
-<main id="main" class="site-main page container" tabindex="-1">
-<div class="page-head"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a class="link" href="index.html">Главная</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><span aria-current="page" data-crumb-current>Контакты и филиалы</span></nav><h1 >Контакты и филиалы</h1></div><section class="section section--tight"><div class="section__head"><h2>Единый контактный центр</h2></div><div class="cluster"><a class="btn btn--primary" href="tel:+77087088811">+7 (708) 708 88 11</a><a class="btn btn--secondary" href="https://wa.me/77087088811">WhatsApp</a><a class="link" href="mailto:info@mamyr.kz">info@mamyr.kz</a></div></section><section class="section section--tight"><div class="section__head"><h2>Филиалы по городам</h2></div><div class="active-filters" data-city-chips></div><div class="grid grid-3" data-branches-grid></div></section><div class="about-split" style="margin-top:2rem">
-  <div class="map-placeholder"><p>Демонстрационная область карты. Адрес и маршрут — в карточке филиала.</p></div>
-  <img src="assets/images/company/company-3.jpg" alt="География присутствия МАМЫР" width="800" height="500" loading="lazy" style="width:100%;max-height:16rem;object-fit:cover;border-radius:8px;border:1px solid var(--color-border)">
-</div>
+<main id="main" class="site-main page container contacts-page" tabindex="-1">
+  <div class="page-head">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a class="link" href="index.html">Главная</a>
+      <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+      <span aria-current="page" data-crumb-current>Контакты и филиалы</span>
+    </nav>
+    <h1>Контакты и филиалы</h1>
+  </div>
+
+  <section class="section section--tight contacts-center">
+    <div class="section__head"><h2>Единый контактный центр</h2></div>
+    <div class="cluster">
+      <a class="btn btn--primary" href="tel:+77087088811">+7 (708) 708 88 11</a>
+      <a class="btn btn--secondary" href="https://wa.me/77087088811">WhatsApp</a>
+      <a class="link" href="mailto:info@mamyr.kz">info@mamyr.kz</a>
+    </div>
+  </section>
+
+  <section class="contacts-branches section section--tight" aria-labelledby="contacts-branches-title">
+    <div class="contacts-branches__head">
+      <h2 id="contacts-branches-title">Филиалы по городам</h2>
+      <p class="contacts-branches__sub">10 городов Казахстана</p>
+    </div>
+    <div class="city-accordion" data-city-accordion role="list"></div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container">

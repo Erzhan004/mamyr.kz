@@ -1,0 +1,124 @@
+[
+  {
+    "id": "facade",
+    "slug": "facade",
+    "nameRu": "Фасад",
+    "nameKz": "Қасбет",
+    "descriptionRu": "Материалы для утепления наружных стен и защиты от ветра.",
+    "descriptionKz": "Сыртқы қабырғаларды жылылауға және желден қорғауға арналған материалдар.",
+    "image": "assets/images/applications/facade.jpg",
+    "categoryIds": [
+      "stone-wool",
+      "vapor-barrier",
+      "fasteners"
+    ],
+    "productIds": []
+  },
+  {
+    "id": "roof",
+    "slug": "roof",
+    "nameRu": "Кровля",
+    "nameKz": "Шатыр",
+    "descriptionRu": "Теплоизоляция и защитные слои для скатных и плоских кровель.",
+    "descriptionKz": "Көлбеу және жазық шатырларға арналған жылу оқшаулағыштар мен қорғаныш қабаттары.",
+    "image": "assets/images/applications/roof.jpg",
+    "categoryIds": [
+      "stone-wool",
+      "glass-wool",
+      "vapor-barrier",
+      "accessories"
+    ],
+    "productIds": []
+  },
+  {
+    "id": "walls",
+    "slug": "walls",
+    "nameRu": "Стены",
+    "nameKz": "Қабырғалар",
+    "descriptionRu": "Утепление каркасных и многослойных стен.",
+    "descriptionKz": "Қаңқалы және көпқабатты қабырғаларды жылылау.",
+    "image": "assets/images/applications/walls.jpg",
+    "categoryIds": [
+      "stone-wool",
+      "glass-wool",
+      "vapor-barrier",
+      "accessories"
+    ],
+    "productIds": []
+  },
+  {
+    "id": "floor",
+    "slug": "floor",
+    "nameRu": "Пол",
+    "nameKz": "Еден",
+    "descriptionRu": "Утеплители и подложки для конструкций пола.",
+    "descriptionKz": "Еден құрылымдарына арналған жылу оқшаулағыштар мен төсемдер.",
+    "image": "assets/images/applications/floor.jpg",
+    "categoryIds": [
+      "xps",
+      "izodom",
+      "stone-wool"
+    ],
+    "productIds": []
+  },
+  {
+    "id": "foundation",
+    "slug": "foundation",
+    "nameRu": "Фундамент",
+    "nameKz": "Іргетас",
+    "descriptionRu": "Теплоизоляция подземных частей здания и материалы для дренажа.",
+    "descriptionKz": "Ғимараттың жерасты бөліктерін жылылауға және дренажға арналған материалдар.",
+    "image": "assets/images/applications/foundation.jpg",
+    "categoryIds": [
+      "xps",
+      "geotextile"
+    ],
+    "productIds": []
+  },
+  {
+    "id": "floors-slabs",
+    "slug": "floors-slabs",
+    "nameRu": "Перекрытия",
+    "nameKz": "Аражабындар",
+    "descriptionRu": "Заполнение пространства между балками и утепление плит перекрытия.",
+    "descriptionKz": "Арқалықтар арасын толтыру және аражабын тақталарын жылылау.",
+    "image": "assets/images/applications/floors-slabs.jpg",
+    "categoryIds": [
+      "stone-wool",
+      "glass-wool",
+      "vapor-barrier",
+      "xps"
+    ],
+    "productIds": []
+  },
+  {
+    "id": "partitions",
+    "slug": "partitions",
+    "nameRu": "Перегородки",
+    "nameKz": "Ішкі қалқалар",
+    "descriptionRu": "Волокнистая изоляция для заполнения каркасных перегородок.",
+    "descriptionKz": "Қаңқалы қалқалардың арасын толтыратын талшықты оқшаулағыштар.",
+    "image": "assets/images/applications/partitions.jpg",
+    "categoryIds": [
+      "stone-wool",
+      "glass-wool"
+    ],
+    "productIds": []
+  },
+  {
+    "id": "engineering",
+    "slug": "engineering",
+    "nameRu": "Инженерные сети",
+    "nameKz": "Инженерлік желілер",
+    "descriptionRu": "Материалы для изоляции труб, воздуховодов и оборудования.",
+    "descriptionKz": "Құбырларды, ауа арналарын және жабдықты оқшаулауға арналған материалдар.",
+    "image": "assets/images/applications/engineering.jpg",
+    "categoryIds": [
+      "rubber-insulation",
+      "technical-insulation",
+      "izodom",
+      "accessories"
+    ],
+    "productIds": []
+  }
+]

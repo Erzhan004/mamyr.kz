@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Товары категории — МАМЫР</title>
+<meta name="description" content="Фильтры по свойствам и производителю, сортировка и региональные предложения.">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/reset.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<style>@media (min-width:1024px){ .header-actions > .btn--icon { display: none !important; } }</style>
+</head>
+<body data-page="category">
+<svg aria-hidden="true" focusable="false" stroke="currentColor" fill="none" stroke-width="1.75" xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 5-2 1.5a14 14 0 0 0 6 6L16.5 13l5 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3.5 5.2 2 2 0 0 1 6.5 3z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M5 19l1.5-4A7.5 7.5 0 1 1 12 19.5a7.4 7.4 0 0 1-3.5-.9L5 19z"/><path d="M9.2 9.5c.2-.5.4-.5.6-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.1-.1.3 0 .4.4.7 1.1 1.4 1.9 1.9.1.1.3.1.4 0l.5-.4c.2-.1.4-.2.5-.1l1.7.7c.3.1.4.3.4.5v.5c0 .2 0 .4-.5.6a3.6 3.6 0 0 1-1.7.3c-2.5 0-5.4-2.2-6.2-4.7-.2-.6-.2-1.2.2-1.7z"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></symbol>
+</svg>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header" id="site-header">
+  <div class="demo-banner"><strong>Демонстрационный мокап.</strong> Цены и наличие — демонстрационные.</div>
+  <div class="header-utility"><div class="container header-utility__inner">
+    <button type="button" class="city-trigger" data-open-city><svg class="icon icon--sm"><use href="#i-pin"></use></svg><span data-city-label>Выберите город</span></button>
+    <div class="header-utility__right">
+      <a class="header-utility__phone" href="tel:+77087088811">+7 (708) 708 88 11</a>
+      <div class="lang-switch" role="group" aria-label="Язык"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="kz">KZ</button></div>
+    </div>
+  </div></div>
+  <div class="header-main"><div class="container header-main__inner">
+    <a class="logo" href="index.html" aria-label="МАМЫР"><img src="assets/images/logo-mamyr.png" alt="МАМЫР" width="120" height="36" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="logo__text" hidden>МАМЫР</span></a>
+    <nav class="header-nav" aria-label="Основная навигация"><ul class="header-nav__list">
+      <li class="header-catalog-wrap" data-mega-wrap>
+        <button type="button" class="catalog-btn header-nav__link" data-mega-toggle data-nav="catalog" aria-expanded="false" aria-controls="mega-menu">
+          <span data-i18n="nav.catalog">Каталог</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+        </button>
+        <div class="mega" id="mega-menu" role="dialog" aria-modal="true" aria-labelledby="mega-title" hidden>
+          <div class="mega__toolbar"><button type="button" class="mega__back" data-mega-back hidden><svg class="icon icon--sm"><use href="#i-arrow-left"></use></svg>Назад</button><strong class="mega__title" id="mega-title" data-mega-title>Каталог продукции</strong><button type="button" class="btn btn--icon mega__close" data-mega-close aria-label="Закрыть"><svg class="icon"><use href="#i-close"></use></svg></button></div>
+          <div class="mega__tools"><a class="mega__all-products" href="catalog.html">Все товары</a></div>
+          <div class="mega__body"><div class="container mega__inner"><div class="mega__cats" data-mega-cats></div><div class="mega__panel" data-mega-panel></div></div></div>
+          <div class="mega__footer"><div class="container"><a class="mega__full-catalog" href="catalog.html">Перейти в полный каталог</a></div></div>
+        </div>
+      </li>
+      <li><a class="header-nav__link" href="applications.html" data-nav="applications" data-i18n="nav.applications">Области применения</a></li>
+      <li><a class="header-nav__link" href="brands.html" data-nav="brands" data-i18n="nav.brands">Производители</a></li>
+      <li><a class="header-nav__link" href="about.html" data-nav="about" data-i18n="nav.about">О компании</a></li>
+      <li><a class="header-nav__link" href="contacts.html" data-nav="contacts" data-i18n="nav.contacts">Контакты</a></li>
+      <li class="services-nav"><button type="button" class="header-nav__link services-nav__toggle">Сервисы <svg class="icon icon--sm"><use href="#i-chevron-down"></use></svg></button><div class="services-nav__menu"><a href="calculator.html">Калькулятор Изоспан</a><a href="delivery.html">Доставка</a><a href="certificates.html">Сертификаты</a></div></li>
+    </ul></nav>
+    <div class="header-search" data-search-root>
+      <form role="search" action="search.html"><div class="input-group"><span class="input-group__icon"><svg class="icon"><use href="#i-search"></use></svg></span><input class="input" type="search" name="q" aria-label="Поиск по каталогу" data-search-input placeholder="Поиск" autocomplete="off"></div></form>
+      <div class="search-suggest" data-search-suggest></div>
+    </div>
+    <div class="header-actions">
+      <button type="button" class="header-search-toggle btn btn--icon" data-search-toggle aria-label="Открыть поиск"><svg class="icon"><use href="#i-search"></use></svg></button>
+      <a class="btn btn--icon header-phone-mobile" href="tel:+77087088811" aria-label="Позвонить"><svg class="icon"><use href="#i-phone"></use></svg></a>
+      <button type="button" class="btn btn--icon" data-mobile-open aria-label="Меню"><svg class="icon"><use href="#i-menu"></use></svg></button>
+    </div>
+  </div></div>
+  <div class="mobile-top container"><button type="button" class="city-trigger" data-open-city><svg class="icon icon--sm"><use href="#i-pin"></use></svg><span data-city-label>Выберите город</span></button><div class="lang-switch"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="kz">KZ</button></div></div>
+  <div class="header-search-mobile" data-search-root><form role="search" action="search.html"><div class="input-group"><span class="input-group__icon"><svg class="icon"><use href="#i-search"></use></svg></span><input class="input" type="search" name="q" data-search-input aria-label="Поиск по каталогу" placeholder="Поиск по каталогу" autocomplete="off"></div></form><div class="search-suggest" data-search-suggest></div></div>
+</header>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu__head"><strong>Меню</strong><button type="button" class="btn btn--icon" data-mobile-close aria-label="Закрыть"><svg class="icon"><use href="#i-close"></use></svg></button></div>
+  <div class="mobile-menu__body"><div class="mobile-menu__list">
+    <button type="button" data-mega-toggle data-mobile-close-link>Каталог продукции <span>→</span></button>
+    <a href="applications.html" data-mobile-close-link data-i18n="nav.applications">Области применения</a><a href="brands.html" data-mobile-close-link data-i18n="nav.brands">Производители</a><a href="about.html" data-mobile-close-link data-i18n="nav.about">О компании</a><a href="contacts.html" data-mobile-close-link data-i18n="nav.contacts">Контакты</a><a href="calculator.html" data-mobile-close-link data-i18n="nav.calculator">Калькулятор Изоспан</a><a href="delivery.html" data-mobile-close-link data-i18n="nav.delivery">Доставка</a><a href="certificates.html" data-mobile-close-link>Сертификаты</a>
+    <button type="button" data-open-request data-mobile-close-link>Получить консультацию</button>
+  </div></div>
+</div>
+<main id="main" class="site-main page container" tabindex="-1">
+<div class="page-head"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a class="link" href="index.html">Главная</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><a class="link" href="catalog.html">Каталог</a><span class="breadcrumbs__sep" aria-hidden="true">/</span><span aria-current="page" data-crumb-current>Товары категории</span></nav><h1 data-category-title>Товары категории</h1></div>
+<div class="catalog-filterbar">
+  <form class="filters filters-compact" data-filters-desktop onsubmit="return false"></form>
+  <label class="catalog-filterbar__sort"><span>Сортировка</span><select class="select" data-sort>
+    <option value="default">По умолчанию</option><option value="priceAsc">Сначала дешевле</option><option value="priceDesc">Сначала дороже</option><option value="name">По названию</option>
+  </select></label>
+  <button type="button" class="btn btn--secondary catalog-filterbar__all" data-open-filters aria-controls="filters-sheet"><svg class="icon"><use href="#i-filter"></use></svg>Все фильтры <span data-filter-count hidden></span></button>
+</div>
+<div class="results-toolbar"><strong data-results-count aria-live="polite"></strong></div>
+<div class="active-filters" data-active-filters></div><div class="grid grid-3" data-product-grid></div>
+<div class="filters-sheet" id="filters-sheet" role="dialog" aria-modal="true" aria-labelledby="filters-title">
+<div class="filters-sheet__head"><h2 id="filters-title">Фильтры</h2><button class="btn btn--icon" data-close-filters aria-label="Закрыть" type="button">×</button></div>
+<form class="filters-sheet__body" data-filters-mobile onsubmit="return false"></form><div class="filters-sheet__foot"><button class="btn btn--primary" data-apply-filters type="button">Применить фильтры</button></div></div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><p class="footer-brand__name">МАМЫР</p><p>Изоляционные материалы с 1996 года</p></div>
+      <div class="footer-col"><h2 class="footer-col__title" data-i18n="footer.company">Компания</h2>
+        <ul><li><a href="about.html">О компании</a></li><li><a href="contacts.html">Филиалы</a></li></ul></div>
+      <div class="footer-col"><h2 class="footer-col__title" data-i18n="footer.products">Продукция</h2>
+        <ul><li><a href="catalog.html">Каталог</a></li><li><a href="applications.html">Области применения</a></li><li><a href="brands.html">Производители</a></li></ul></div>
+      <div class="footer-col"><h2 class="footer-col__title" data-i18n="footer.services">Услуги</h2>
+        <ul><li><a href="delivery.html">Доставка</a></li><li><a href="certificates.html">Сертификаты</a></li><li><a href="calculator.html">Калькулятор Изоспан</a></li></ul></div>
+      <div class="footer-col"><h2 class="footer-col__title" data-i18n="nav.contacts">Контакты</h2>
+        <ul><li><a href="tel:+77087088811">+7 (708) 708 88 11</a></li><li><a href="mailto:info@mamyr.kz">info@mamyr.kz</a></li><li><a href="https://wa.me/77087088811">WhatsApp</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© ГК МАМЫР</span><a href="privacy.html" data-i18n="footer.privacy">Политика конфиденциальности</a></div>
+  </div>
+</footer>
+<div class="modal-root" id="modal-city" hidden aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal stack" role="dialog" aria-modal="true" aria-labelledby="city-title" tabindex="-1">
+    <div class="modal__head"><h2 class="modal__title" id="city-title" data-i18n="city.select">Выберите город</h2><button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button></div>
+    <label class="field"><span data-i18n="city.search">Найти город</span><input class="input" type="search" id="city-search" autocomplete="off"></label>
+    <div class="city-list" id="city-list"></div>
+  </div>
+</div>
+<div class="modal-root" id="modal-request" hidden aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <div class="modal modal--lg" role="dialog" aria-modal="true" aria-labelledby="request-title" tabindex="-1">
+    <div class="modal__head"><h2 class="modal__title" id="request-title" data-i18n="actions.request">Оставить заявку</h2><button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button></div>
+    <form class="stack" id="request-form" data-mamyr-form method="post" novalidate>
+      <input type="hidden" name="type" value="consultation"><input type="hidden" name="productId"><input type="hidden" name="productName"><input type="hidden" name="article">
+      <p data-product-summary hidden><strong data-summary-name></strong><br><span data-summary-article></span></p>
+      <label class="field"><span class="field__label" data-i18n="form.name">Ваше имя</span><input class="input" name="name" autocomplete="given-name"></label>
+      <label class="field"><span class="field__label"><span data-i18n="form.phone">Телефон</span> *</span><input class="input" type="tel" name="phone" autocomplete="tel" aria-describedby="phone-error" required><span id="phone-error" class="field__error" data-error-for="phone" aria-live="polite"></span></label>
+      <p>Ваш город: <strong data-form-city>Город не выбран</strong></p>
+      <div data-qty-wrap hidden><label class="field"><span class="field__label" data-i18n="product.quantity">Количество</span><input class="input" type="number" min="1" step="1" name="quantity"></label></div>
+      <label class="field"><span class="field__label" data-i18n="form.comment">Комментарий</span><textarea class="textarea" name="comment" rows="3"></textarea></label>
+      <label class="checkbox"><input type="checkbox" name="consent" aria-describedby="consent-error" required><span><span data-i18n="form.consent">Я согласен на обработку персональных данных</span>. <a class="link" href="privacy.html" target="_blank" rel="noopener" data-i18n="footer.privacy">Политика конфиденциальности</a></span></label>
+      <span class="field__error" id="consent-error" data-error-for="consent" aria-live="polite"></span>
+      <p class="text-caption">Это демонстрация. Не указывайте реальные персональные данные.</p>
+      <button class="btn btn--primary" type="submit" data-i18n="form.submit">Отправить заявку</button>
+    </form>
+  </div>
+</div>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/modal.js"></script>
+<script src="assets/js/city.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/filters.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

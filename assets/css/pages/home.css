@@ -221,3 +221,331 @@
   border-color: var(--color-primary);
   color: var(--color-primary);
 }
+
+/* ===== Map Section ===== */
+.map-section {
+  background: #f4f3ef;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding-block: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .map-section {
+    padding-block: var(--space-12);
+  }
+}
+
+.map-section__layout {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  display: grid;
+  gap: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .map-section__layout {
+    grid-template-columns: minmax(17rem, 20rem) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-8);
+  }
+}
+
+.map-section__eyebrow {
+  font-size: var(--text-caption);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.map-section__intro h2 {
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--lh-snug);
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-4);
+}
+
+.map-section__desc {
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  max-width: 30rem;
+}
+
+.map-section__stats {
+  display: flex;
+  gap: var(--space-5);
+  margin-top: var(--space-5);
+}
+
+.map-section__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.map-section__stat strong {
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-bold);
+  line-height: 1.1;
+  color: var(--color-primary);
+}
+
+.map-section__stat span {
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+}
+
+.map-section__link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: var(--space-5);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+}
+
+.map-section__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+/* SVG map */
+.map-section__map {
+  position: relative;
+  min-width: 0;
+}
+
+.map-section__svg-host {
+  width: 100%;
+  line-height: 0;
+}
+
+.map-section__svg-fallback {
+  margin: 0;
+  padding: var(--space-6);
+  line-height: 1.5;
+  font-size: var(--text-secondary);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+#kz-map {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.kz-fill {
+  fill: #dce9e3;
+  stroke: #123d2e;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+/* Markers baked into geographic SVG */
+.kz-marker {
+  cursor: pointer;
+  outline: none;
+}
+
+.kz-marker__hit {
+  fill: transparent;
+  stroke: none;
+  pointer-events: all;
+}
+
+.kz-marker__dot {
+  fill: var(--color-primary);
+  stroke: #fff;
+  stroke-width: 2;
+  transition: fill 140ms ease, transform 140ms ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.kz-marker:hover .kz-marker__dot,
+.kz-marker:focus-visible .kz-marker__dot {
+  fill: #1a5a40;
+  transform: scale(1.2);
+}
+
+.kz-marker.is-active .kz-marker__dot {
+  fill: #f3c343;
+  stroke: #123d2e;
+  transform: scale(1.25);
+}
+
+.kz-marker__label {
+  fill: #123d2e;
+  font-family: var(--font-family);
+  font-size: 12px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: rgba(244, 243, 239, 0.92);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  pointer-events: none;
+  user-select: none;
+}
+
+.kz-marker.is-active .kz-marker__label {
+  font-weight: 700;
+}
+
+.kz-marker:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 639px) {
+  .kz-marker__label {
+    font-size: 10px;
+  }
+}
+
+/* Mobile city list */
+.map-city-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 1024px) {
+  .map-city-list {
+    display: none;
+  }
+}
+
+.map-city-list__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.25rem;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-caption);
+  font-weight: var(--font-weight-medium);
+  background: var(--color-bg);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.map-city-list__btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.map-city-list__btn.is-active {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* Branch info card */
+.map-card {
+  margin-top: var(--space-5);
+  padding: var(--space-5);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  animation: map-card-in 180ms ease;
+}
+
+@keyframes map-card-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.map-card--mobile {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .map-card--mobile {
+    display: block;
+  }
+  /* desktop card hidden on mobile */
+  #map-card {
+    display: none !important;
+  }
+}
+
+.map-card__city {
+  font-size: 1.125rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+}
+
+.map-card__address {
+  font-size: var(--text-secondary);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.map-card__contacts {
+  display: grid;
+  gap: var(--space-1);
+  margin-bottom: var(--space-4);
+}
+
+.map-card__phone,
+.map-card__email {
+  font-size: var(--text-secondary);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.map-card__phone:hover,
+.map-card__email:hover {
+  text-decoration: underline;
+}
+
+.map-card__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.map-card__call {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.125rem;
+  border-radius: 6px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.map-card__call:hover {
+  background: var(--color-primary-hover);
+}
+
+.map-card__call .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.map-card__more {
+  font-size: var(--text-secondary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+}
+
+.map-card__more:hover {
+  text-decoration: underline;
+}

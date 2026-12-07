@@ -1,0 +1,4938 @@
+[
+  {
+    "id": "technoblok-standard-50",
+    "slug": "technoblok-standard-50",
+    "categoryId": "stone-wool",
+    "brandId": "technonicol",
+    "nameRu": "ТЕХНОБЛОК СТАНДАРТ, 50 мм",
+    "nameKz": "ТЕХНОБЛОК СТАНДАРТ, 50 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ТЕХНОБЛОК СТАНДАРТ, 50 мм. Плита из каменной ваты.",
+    "descriptionKz": "ТЕХНОБЛОК СТАНДАРТ, 50 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-001",
+    "images": [
+      "assets/images/products/technoblok-standard-50.jpg"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "density": 45,
+      "length": 1200,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "partitions"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 8700,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 10,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 8820,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 8945,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 9065,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 9185,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 14,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 9310,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 9430,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 9555,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 9675,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 18,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 9795,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 9920,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "technoblok-standard-100",
+    "slug": "technoblok-standard-100",
+    "categoryId": "stone-wool",
+    "brandId": "technonicol",
+    "nameRu": "ТЕХНОБЛОК СТАНДАРТ, 100 мм",
+    "nameKz": "ТЕХНОБЛОК СТАНДАРТ, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ТЕХНОБЛОК СТАНДАРТ, 100 мм. Плита из каменной ваты.",
+    "descriptionKz": "ТЕХНОБЛОК СТАНДАРТ, 100 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-002",
+    "images": [
+      "assets/images/products/technoblok-standard-50.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "density": 45,
+      "length": 1200,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "floors-slabs"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 14800,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 15005,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 15215,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 15420,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 15630,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 15835,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 16045,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 23,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 16250,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 24,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 16460,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 16665,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 16870,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "technoruf-n30-100",
+    "slug": "technoruf-n30-100",
+    "categoryId": "stone-wool",
+    "brandId": "technonicol",
+    "nameRu": "ТЕХНОРУФ Н30, 100 мм",
+    "nameKz": "ТЕХНОРУФ Н30, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ТЕХНОРУФ Н30, 100 мм. Плита из каменной ваты.",
+    "descriptionKz": "ТЕХНОРУФ Н30, 100 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-003",
+    "images": [
+      "assets/images/categories/stone-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "density": 115,
+      "length": 1200,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "roof"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 17600,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 17845,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 18095,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 26,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 18340,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 27,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 18585,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 18830,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 19080,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 19325,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 19570,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 19820,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 20065,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 34,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "baswool-light-50",
+    "slug": "baswool-light-50",
+    "categoryId": "stone-wool",
+    "brandId": "baswool",
+    "nameRu": "BASWOOL ЛАЙТ, 50 мм",
+    "nameKz": "BASWOOL ЛАЙТ, 50 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "BASWOOL ЛАЙТ, 50 мм. Плита из каменной ваты.",
+    "descriptionKz": "BASWOOL ЛАЙТ, 50 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-004",
+    "images": [
+      "assets/images/categories/stone-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "density": 35,
+      "length": 1200,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "partitions",
+      "walls"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 7400,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 7505,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 32,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 7605,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 7710,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 7815,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 7920,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 36,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 8020,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 8125,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 8230,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 8330,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 40,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 8435,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "baswool-light-150",
+    "slug": "baswool-light-150",
+    "categoryId": "stone-wool",
+    "brandId": "baswool",
+    "nameRu": "BASWOOL ЛАЙТ, 150 мм",
+    "nameKz": "BASWOOL ЛАЙТ, 150 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "BASWOOL ЛАЙТ, 150 мм. Плита из каменной ваты.",
+    "descriptionKz": "BASWOOL ЛАЙТ, 150 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-005",
+    "images": [
+      "assets/images/categories/stone-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 150,
+      "density": 35,
+      "length": 1200,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "roof",
+      "floors-slabs"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 15700,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 38,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 15920,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 16140,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 16360,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 16580,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 42,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 16800,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 17020,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 17240,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 17460,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 46,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 17680,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 17900,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "izoterm-light-100",
+    "slug": "izoterm-light-100",
+    "categoryId": "stone-wool",
+    "brandId": "izoterm",
+    "nameRu": "IZOTERM ЛАЙТ, 100 мм",
+    "nameKz": "IZOTERM ЛАЙТ, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "IZOTERM ЛАЙТ, 100 мм. Плита из каменной ваты.",
+    "descriptionKz": "IZOTERM ЛАЙТ, 100 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-006",
+    "images": [
+      "assets/images/categories/stone-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "density": 35,
+      "length": 1000,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "partitions",
+      "walls"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 9600,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 9735,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 9870,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 10005,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 10140,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 10270,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 10405,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 51,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 10540,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 52,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 10675,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 10810,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 10945,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "ecover-light-50",
+    "slug": "ecover-light-50",
+    "categoryId": "stone-wool",
+    "brandId": "ecover",
+    "nameRu": "ЭКОВЕР ЛАЙТ, 50 мм",
+    "nameKz": "ЭКОВЕР ЛАЙТ, 50 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ЭКОВЕР ЛАЙТ, 50 мм. Плита из каменной ваты.",
+    "descriptionKz": "ЭКОВЕР ЛАЙТ, 50 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-007",
+    "images": [
+      "assets/images/categories/stone-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "density": 35,
+      "length": 1000,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "partitions",
+      "floors-slabs"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 8100,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 8215,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 8325,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 54,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 8440,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 55,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 8555,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 8665,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 8780,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 8895,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 9005,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 9120,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 9235,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 62,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "technovent-standard-100",
+    "slug": "technovent-standard-100",
+    "categoryId": "stone-wool",
+    "brandId": "technonicol",
+    "nameRu": "ТЕХНОВЕНТ СТАНДАРТ, 100 мм",
+    "nameKz": "ТЕХНОВЕНТ СТАНДАРТ, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ТЕХНОВЕНТ СТАНДАРТ, 100 мм. Плита из каменной ваты.",
+    "descriptionKz": "ТЕХНОВЕНТ СТАНДАРТ, 100 мм. Тас мақтадан жасалған тақта.",
+    "article": "DEMO-MAM-008",
+    "images": [
+      "assets/images/categories/stone-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "density": 80,
+      "length": 1200,
+      "width": 600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "facade"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 19500,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 19775,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 60,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 20045,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 20320,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 20590,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 20865,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 64,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 21140,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 21410,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 21685,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 21955,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 68,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 22230,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "ursa-geo-m11",
+    "slug": "ursa-geo-m11",
+    "categoryId": "glass-wool",
+    "brandId": "ursa",
+    "nameRu": "URSA GEO М-11, 50 мм",
+    "nameKz": "URSA GEO М-11, 50 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "URSA GEO М-11, 50 мм. Утеплитель из стекловолокна.",
+    "descriptionKz": "URSA GEO М-11, 50 мм. Шыны талшықты жылу оқшаулағыш.",
+    "article": "DEMO-MAM-009",
+    "images": [
+      "assets/images/categories/glass-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "length": 9000,
+      "width": 1200
+    },
+    "attributesDemo": true,
+    "applications": [
+      "floors-slabs"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 10900,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 66,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 11055,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 11205,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 11360,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 11510,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 70,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 11665,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 11815,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 11970,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 12120,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 74,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 12275,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 12425,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "ursa-terra-34pn",
+    "slug": "ursa-terra-34pn",
+    "categoryId": "glass-wool",
+    "brandId": "ursa",
+    "nameRu": "URSA TERRA 34 PN PRO, 100 мм",
+    "nameKz": "URSA TERRA 34 PN PRO, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "URSA TERRA 34 PN PRO, 100 мм. Утеплитель из стекловолокна.",
+    "descriptionKz": "URSA TERRA 34 PN PRO, 100 мм. Шыны талшықты жылу оқшаулағыш.",
+    "article": "DEMO-MAM-010",
+    "images": [
+      "assets/images/categories/glass-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "length": 1250,
+      "width": 610
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "roof"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 12800,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 12980,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 13160,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 13340,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 13515,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 13695,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 13875,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 79,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 14055,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 80,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 14235,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 14415,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 14590,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "knauf-nord",
+    "slug": "knauf-nord",
+    "categoryId": "glass-wool",
+    "brandId": "knauf",
+    "nameRu": "KNAUF NORD, 100 мм",
+    "nameKz": "KNAUF NORD, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "KNAUF NORD, 100 мм. Утеплитель из стекловолокна.",
+    "descriptionKz": "KNAUF NORD, 100 мм. Шыны талшықты жылу оқшаулағыш.",
+    "article": "DEMO-MAM-011",
+    "images": [
+      "assets/images/categories/glass-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "length": 1250,
+      "width": 610
+    },
+    "attributesDemo": true,
+    "applications": [
+      "roof",
+      "walls"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 14300,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 14500,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 14700,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 4,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 14900,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 5,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 15100,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 15300,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 15500,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 15700,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 15900,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 16100,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 16300,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 12,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isover-warm-walls",
+    "slug": "isover-warm-walls",
+    "categoryId": "glass-wool",
+    "brandId": "isover",
+    "nameRu": "ISOVER Тёплые Стены, 50 мм",
+    "nameKz": "ISOVER Тёплые Стены, 50 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ISOVER Тёплые Стены, 50 мм. Утеплитель из стекловолокна.",
+    "descriptionKz": "ISOVER Тёплые Стены, 50 мм. Шыны талшықты жылу оқшаулағыш.",
+    "article": "DEMO-MAM-012",
+    "images": [
+      "assets/images/products/isover-warm-walls.png"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "length": 1170,
+      "width": 610
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 11200,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 11355,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 10,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 11515,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 11670,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 11825,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 11985,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 14,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 12140,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 12300,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 12455,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 12610,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 18,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 12770,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "ursa-geo-m15",
+    "slug": "ursa-geo-m15",
+    "categoryId": "glass-wool",
+    "brandId": "ursa",
+    "nameRu": "URSA GEO М-15, 100 мм",
+    "nameKz": "URSA GEO М-15, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "URSA GEO М-15, 100 мм. Утеплитель из стекловолокна.",
+    "descriptionKz": "URSA GEO М-15, 100 мм. Шыны талшықты жылу оқшаулағыш.",
+    "article": "DEMO-MAM-013",
+    "images": [
+      "assets/images/categories/glass-wool.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "length": 7000,
+      "width": 1200
+    },
+    "attributesDemo": true,
+    "applications": [
+      "floors-slabs",
+      "roof"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 12600,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 16,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 12775,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 12955,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 13130,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 13305,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 20,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 13480,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 13660,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 13835,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 14010,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 24,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 14190,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 14365,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-geo-r100",
+    "slug": "isospan-geo-r100",
+    "categoryId": "geotextile",
+    "brandId": "isospan",
+    "nameRu": "ИЗОСПАН ГЕО R100",
+    "nameKz": "ИЗОСПАН ГЕО R100",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ИЗОСПАН ГЕО R100. Водопроницаемое полотно для разделения слоёв грунта.",
+    "descriptionKz": "ИЗОСПАН ГЕО R100. Топырақ қабаттарын ажырататын су өткізгіш төсем.",
+    "article": "DEMO-MAM-014",
+    "images": [
+      "assets/images/products/isospan-geo-r100.png"
+    ],
+    "attributes": {
+      "surfaceDensity": 100,
+      "width": 1600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "foundation"
+    ],
+    "unit": "m2",
+    "unitLabelRu": "м²",
+    "unitLabelKz": "м²",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 310,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 315,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 320,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 325,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 325,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 330,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 335,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "in_stock",
+        "stockQuantity": 29,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 340,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "in_stock",
+        "stockQuantity": 30,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 345,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 350,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 355,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-geo-r150",
+    "slug": "isospan-geo-r150",
+    "categoryId": "geotextile",
+    "brandId": "isospan",
+    "nameRu": "ИЗОСПАН ГЕО R150",
+    "nameKz": "ИЗОСПАН ГЕО R150",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ИЗОСПАН ГЕО R150. Водопроницаемое полотно для разделения слоёв грунта.",
+    "descriptionKz": "ИЗОСПАН ГЕО R150. Топырақ қабаттарын ажырататын су өткізгіш төсем.",
+    "article": "DEMO-MAM-015",
+    "images": [
+      "assets/images/products/isospan-geo-r150.png"
+    ],
+    "attributes": {
+      "surfaceDensity": 150,
+      "width": 1600
+    },
+    "attributesDemo": true,
+    "applications": [
+      "foundation"
+    ],
+    "unit": "m2",
+    "unitLabelRu": "м²",
+    "unitLabelKz": "м²",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 420,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 425,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 430,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "in_stock",
+        "stockQuantity": 32,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 440,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "in_stock",
+        "stockQuantity": 33,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 445,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 450,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 455,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 460,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 465,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 475,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 480,
+        "currency": "KZT",
+        "unit": "m2",
+        "stockStatus": "in_stock",
+        "stockQuantity": 40,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-a",
+    "slug": "isospan-a",
+    "categoryId": "vapor-barrier",
+    "brandId": "isospan",
+    "nameRu": "ИЗОСПАН A",
+    "nameKz": "ИЗОСПАН A",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ИЗОСПАН A. Ветрозащитная паропроницаемая мембрана для наружной стороны утеплителя.",
+    "descriptionKz": "ИЗОСПАН A. Оқшаулағыштың сыртынан төселетін, бу өткізетін желден қорғау мембранасы.",
+    "article": "DEMO-MAM-016",
+    "images": [
+      "assets/images/categories/vapor-barrier.jpg"
+    ],
+    "attributes": {
+      "width": 1600,
+      "area": 70
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "facade"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 12600,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 12775,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 38,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 12955,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 13130,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 13305,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 13480,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 42,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 13660,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 13835,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 14010,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 14190,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 46,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 14365,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-b",
+    "slug": "isospan-b",
+    "categoryId": "vapor-barrier",
+    "brandId": "isospan",
+    "nameRu": "ИЗОСПАН B",
+    "nameKz": "ИЗОСПАН B",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ИЗОСПАН B. Пароизоляция для защиты утеплителя от водяного пара со стороны помещения.",
+    "descriptionKz": "ИЗОСПАН B. Бөлме ішінен шығатын су буынан оқшаулағышты қорғайтын бу тосқауылы.",
+    "article": "DEMO-MAM-017",
+    "images": [
+      "assets/images/categories/vapor-barrier.jpg"
+    ],
+    "attributes": {
+      "width": 1600,
+      "area": 70
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "roof",
+      "floors-slabs"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 11900,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 44,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 12065,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 12235,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 12400,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 12565,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 48,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 12735,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 12900,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 13065,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 13235,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 52,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 13400,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 13565,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-d",
+    "slug": "isospan-d",
+    "categoryId": "vapor-barrier",
+    "brandId": "isospan",
+    "nameRu": "ИЗОСПАН D",
+    "nameKz": "ИЗОСПАН D",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ИЗОСПАН D. Прочное гидро-пароизоляционное полотно для неутеплённой скатной кровли.",
+    "descriptionKz": "ИЗОСПАН D. Жылыланбаған көлбеу шатырды су мен будан қорғайтын берік төсем.",
+    "article": "DEMO-MAM-018",
+    "images": [
+      "assets/images/categories/vapor-barrier.jpg"
+    ],
+    "attributes": {
+      "width": 1600,
+      "area": 70
+    },
+    "attributesDemo": true,
+    "applications": [
+      "roof"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 14400,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 14600,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 14805,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 15005,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 15205,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 15410,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 15610,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 57,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 15810,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 58,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 16015,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 16215,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 16415,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-am",
+    "slug": "isospan-am",
+    "categoryId": "vapor-barrier",
+    "brandId": "isospan",
+    "nameRu": "ИЗОСПАН AM",
+    "nameKz": "ИЗОСПАН AM",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ИЗОСПАН AM. Диффузионная мембрана для защиты утеплителя от ветра и осадков.",
+    "descriptionKz": "ИЗОСПАН AM. Оқшаулағышты жел мен жауын-шашыннан қорғайтын диффузиялық мембрана.",
+    "article": "DEMO-MAM-019",
+    "images": [
+      "assets/images/categories/vapor-barrier.jpg"
+    ],
+    "attributes": {
+      "width": 1600,
+      "area": 70
+    },
+    "attributesDemo": true,
+    "applications": [
+      "roof",
+      "walls"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 19300,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 19570,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 19840,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 60,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 20110,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 61,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 20380,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 20650,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 20920,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 21190,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 21460,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 21730,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 22000,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 68,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "carbon-eco-50",
+    "slug": "carbon-eco-50",
+    "categoryId": "xps",
+    "brandId": "technonicol",
+    "nameRu": "ТЕХНОНИКОЛЬ XPS CARBON ECO, 50 мм",
+    "nameKz": "ТЕХНОНИКОЛЬ XPS CARBON ECO, 50 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ТЕХНОНИКОЛЬ XPS CARBON ECO, 50 мм. Жёсткая теплоизоляционная плита из XPS.",
+    "descriptionKz": "ТЕХНОНИКОЛЬ XPS CARBON ECO, 50 мм. XPS-тен жасалған қатты жылу оқшаулағыш тақта.",
+    "article": "DEMO-MAM-020",
+    "images": [
+      "assets/images/products/carbon-eco-50.png"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "length": 1180,
+      "width": 580
+    },
+    "attributesDemo": true,
+    "applications": [
+      "foundation",
+      "floor"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 11800,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 11965,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 66,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 12130,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 12295,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 12460,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 12625,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 70,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 12790,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 12955,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 13120,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 13285,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 74,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 13450,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "technoplex-30",
+    "slug": "technoplex-30",
+    "categoryId": "xps",
+    "brandId": "technonicol",
+    "nameRu": "ТЕХНОПЛЕКС, 30 мм",
+    "nameKz": "ТЕХНОПЛЕКС, 30 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ТЕХНОПЛЕКС, 30 мм. Жёсткая теплоизоляционная плита из XPS.",
+    "descriptionKz": "ТЕХНОПЛЕКС, 30 мм. XPS-тен жасалған қатты жылу оқшаулағыш тақта.",
+    "article": "DEMO-MAM-021",
+    "images": [
+      "assets/images/categories/xps.jpg"
+    ],
+    "attributes": {
+      "thickness": 30,
+      "length": 1180,
+      "width": 580
+    },
+    "attributesDemo": true,
+    "applications": [
+      "floor"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 9100,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 72,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 9225,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 9355,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 9480,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 9610,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 76,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 9735,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 9865,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 9990,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 10120,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 80,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 10245,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 10375,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "penoplex-comfort-50",
+    "slug": "penoplex-comfort-50",
+    "categoryId": "xps",
+    "brandId": "penoplex",
+    "nameRu": "ПЕНОПЛЭКС КОМФОРТ, 50 мм",
+    "nameKz": "ПЕНОПЛЭКС КОМФОРТ, 50 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ПЕНОПЛЭКС КОМФОРТ, 50 мм. Жёсткая теплоизоляционная плита из XPS.",
+    "descriptionKz": "ПЕНОПЛЭКС КОМФОРТ, 50 мм. XPS-тен жасалған қатты жылу оқшаулағыш тақта.",
+    "article": "DEMO-MAM-022",
+    "images": [
+      "assets/images/categories/xps.jpg"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "length": 1185,
+      "width": 585
+    },
+    "attributesDemo": true,
+    "applications": [
+      "floor"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 11500,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 11660,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 11820,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 11985,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 12145,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 12305,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 12465,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 7,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 12625,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 8,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 12790,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 12950,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 13110,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "penoplex-foundation-100",
+    "slug": "penoplex-foundation-100",
+    "categoryId": "xps",
+    "brandId": "penoplex",
+    "nameRu": "ПЕНОПЛЭКС ФУНДАМЕНТ, 100 мм",
+    "nameKz": "ПЕНОПЛЭКС ФУНДАМЕНТ, 100 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "ПЕНОПЛЭКС ФУНДАМЕНТ, 100 мм. Жёсткая теплоизоляционная плита из XPS.",
+    "descriptionKz": "ПЕНОПЛЭКС ФУНДАМЕНТ, 100 мм. XPS-тен жасалған қатты жылу оқшаулағыш тақта.",
+    "article": "DEMO-MAM-023",
+    "images": [
+      "assets/images/categories/xps.jpg"
+    ],
+    "attributes": {
+      "thickness": 100,
+      "length": 1185,
+      "width": 585
+    },
+    "attributesDemo": true,
+    "applications": [
+      "foundation",
+      "floor"
+    ],
+    "unit": "pack",
+    "unitLabelRu": "упаковка",
+    "unitLabelKz": "қаптама",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 17900,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 18150,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 18400,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 10,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 18650,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 11,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 18900,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 19155,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 19405,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 19655,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 19905,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 20155,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 20405,
+        "currency": "KZT",
+        "unit": "pack",
+        "stockStatus": "in_stock",
+        "stockQuantity": 18,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "misot-flex-tube-22",
+    "slug": "misot-flex-tube-22",
+    "categoryId": "rubber-insulation",
+    "brandId": "misot-flex",
+    "nameRu": "Трубка Misot-Flex 13 × 22 мм",
+    "nameKz": "Misot-Flex түтігі, 13 × 22 мм",
+    "descriptionRu": "Трубка Misot-Flex 13 × 22 мм. Гибкая изоляция из вспененного каучука.",
+    "descriptionKz": "Misot-Flex түтігі, 13 × 22 мм. Көбіктендірілген каучуктан жасалған иілгіш оқшаулағыш.",
+    "article": "DEMO-MAM-024",
+    "images": [
+      "assets/images/products/misot-flex-tube-22.png"
+    ],
+    "attributes": {
+      "thickness": 13,
+      "innerDiameter": 22,
+      "length": 2000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "engineering"
+    ],
+    "unit": "pcs",
+    "unitLabelRu": "шт.",
+    "unitLabelKz": "дана",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 740,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 750,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 16,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 760,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 770,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 780,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 790,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 20,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 800,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 815,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 825,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 835,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 24,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 845,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "armaflex-ace-28",
+    "slug": "armaflex-ace-28",
+    "categoryId": "rubber-insulation",
+    "brandId": "armacell",
+    "nameRu": "Трубка ArmaFlex ACE 19 × 28 мм",
+    "nameKz": "ArmaFlex ACE түтігі, 19 × 28 мм",
+    "descriptionRu": "Трубка ArmaFlex ACE 19 × 28 мм. Гибкая изоляция из вспененного каучука.",
+    "descriptionKz": "ArmaFlex ACE түтігі, 19 × 28 мм. Көбіктендірілген каучуктан жасалған иілгіш оқшаулағыш.",
+    "article": "DEMO-MAM-025",
+    "images": [
+      "assets/images/categories/rubber-insulation.png"
+    ],
+    "attributes": {
+      "thickness": 19,
+      "innerDiameter": 28,
+      "length": 2000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "engineering"
+    ],
+    "unit": "pcs",
+    "unitLabelRu": "шт.",
+    "unitLabelKz": "дана",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 1760,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 22,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 1785,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 1810,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 1835,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 1860,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 26,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 1885,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 1910,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 1930,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 1955,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 30,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 1980,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 2005,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "misot-flex-roll-13",
+    "slug": "misot-flex-roll-13",
+    "categoryId": "rubber-insulation",
+    "brandId": "misot-flex",
+    "nameRu": "Рулон Misot-Flex, 13 мм",
+    "nameKz": "Misot-Flex орамы, 13 мм",
+    "descriptionRu": "Рулон Misot-Flex, 13 мм. Гибкая изоляция из вспененного каучука.",
+    "descriptionKz": "Misot-Flex орамы, 13 мм. Көбіктендірілген каучуктан жасалған иілгіш оқшаулағыш.",
+    "article": "DEMO-MAM-026",
+    "images": [
+      "assets/images/products/misot-flex-roll-13.png"
+    ],
+    "attributes": {
+      "thickness": 13,
+      "width": 1000,
+      "length": 10000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "engineering"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 28700,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 29100,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 29505,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 29905,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 30305,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 30710,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 31110,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 35,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 31515,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 36,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 31915,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 32315,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 32720,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "izoterm-rw-57",
+    "slug": "izoterm-rw-57",
+    "categoryId": "technical-insulation",
+    "brandId": "izoterm",
+    "nameRu": "Цилиндр IZOTERM RW, Ø57 мм",
+    "nameKz": "IZOTERM RW цилиндрі, Ø57 мм",
+    "descriptionRu": "Цилиндр IZOTERM RW, Ø57 мм. Минераловолокнистая изоляция для инженерных систем.",
+    "descriptionKz": "IZOTERM RW цилиндрі, Ø57 мм. Инженерлік жүйелерге арналған минералды талшықты оқшаулағыш.",
+    "article": "DEMO-MAM-027",
+    "images": [
+      "assets/images/products/izoterm-rw-57.png"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "innerDiameter": 57,
+      "length": 1000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "engineering"
+    ],
+    "unit": "pcs",
+    "unitLabelRu": "шт.",
+    "unitLabelKz": "дана",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 2300,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 2330,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 2365,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 38,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 2395,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 39,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 2430,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 2460,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 2495,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 2525,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 2560,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 2590,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 2620,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 46,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "izoterm-rw-alu-89",
+    "slug": "izoterm-rw-alu-89",
+    "categoryId": "technical-insulation",
+    "brandId": "izoterm",
+    "nameRu": "Цилиндр IZOTERM RW ALU, Ø89 мм",
+    "nameKz": "IZOTERM RW ALU цилиндрі, Ø89 мм",
+    "descriptionRu": "Цилиндр IZOTERM RW ALU, Ø89 мм. Минераловолокнистая изоляция для инженерных систем.",
+    "descriptionKz": "IZOTERM RW ALU цилиндрі, Ø89 мм. Инженерлік жүйелерге арналған минералды талшықты оқшаулағыш.",
+    "article": "DEMO-MAM-028",
+    "images": [
+      "assets/images/products/izoterm-rw-alu-89.png"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "innerDiameter": 89,
+      "length": 1000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "engineering"
+    ],
+    "unit": "pcs",
+    "unitLabelRu": "шт.",
+    "unitLabelKz": "дана",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 3750,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 3805,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 44,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 3855,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 3910,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 3960,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 4015,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 48,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 4065,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 4120,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 4170,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 4225,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 52,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 4275,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "izoterm-wired-mat",
+    "slug": "izoterm-wired-mat",
+    "categoryId": "technical-insulation",
+    "brandId": "izoterm",
+    "nameRu": "Мат прошивной IZOTERM, 50 мм",
+    "nameKz": "IZOTERM тігілген төсеніші, 50 мм",
+    "descriptionRu": "Мат прошивной IZOTERM, 50 мм. Минераловолокнистая изоляция для инженерных систем.",
+    "descriptionKz": "IZOTERM тігілген төсеніші, 50 мм. Инженерлік жүйелерге арналған минералды талшықты оқшаулағыш.",
+    "article": "DEMO-MAM-029",
+    "images": [
+      "assets/images/products/izoterm-wired-mat.png"
+    ],
+    "attributes": {
+      "thickness": 50,
+      "width": 1000,
+      "length": 2000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "engineering"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 9600,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 50,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 9735,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 9870,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 10005,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 10140,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 54,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 10270,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 10405,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 10540,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 10675,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 58,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 10810,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 10945,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "izodom-ppi-3",
+    "slug": "izodom-ppi-3",
+    "categoryId": "izodom",
+    "brandId": "izodom",
+    "nameRu": "Изодом ППИ, 3 мм",
+    "nameKz": "Изодом ППИ, 3 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "Изодом ППИ, 3 мм. Рулонная изоляция на основе вспененного полиэтилена.",
+    "descriptionKz": "Изодом ППИ, 3 мм. Көбіктендірілген полиэтиленнен жасалған орам оқшаулағыш.",
+    "article": "DEMO-MAM-030",
+    "images": [
+      "assets/images/categories/izodom.jpg"
+    ],
+    "attributes": {
+      "width": 1000,
+      "length": 50000,
+      "thickness": 3
+    },
+    "attributesDemo": true,
+    "applications": [
+      "floor"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 8850,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 8975,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 9100,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 9220,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 9345,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 9470,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 9595,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 63,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 9715,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 64,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 9840,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 9965,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 10090,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "izodom-pf-5",
+    "slug": "izodom-pf-5",
+    "categoryId": "izodom",
+    "brandId": "izodom",
+    "nameRu": "Изодом ПФ, 5 мм",
+    "nameKz": "Изодом ПФ, 5 мм",
+    "nameKzNote": "Өнім желісінің түпнұсқа атауы сақталды.",
+    "descriptionRu": "Изодом ПФ, 5 мм. Рулонная изоляция на основе вспененного полиэтилена.",
+    "descriptionKz": "Изодом ПФ, 5 мм. Көбіктендірілген полиэтиленнен жасалған орам оқшаулағыш.",
+    "article": "DEMO-MAM-031",
+    "images": [
+      "assets/images/categories/izodom.jpg"
+    ],
+    "attributes": {
+      "width": 1000,
+      "length": 25000,
+      "thickness": 5
+    },
+    "attributesDemo": true,
+    "applications": [
+      "floor",
+      "engineering"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 10100,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 10240,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 10385,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 66,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 10525,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 67,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 10665,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 10805,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 10950,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 11090,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 11230,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 11375,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 11515,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 74,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "agrotex-white-30",
+    "slug": "agrotex-white-30",
+    "categoryId": "coverings",
+    "brandId": "agrotex",
+    "nameRu": "Агротекс 30, белый",
+    "nameKz": "Ақ Агротекс 30",
+    "descriptionRu": "Агротекс 30, белый. Белое полотно для укрытия растений.",
+    "descriptionKz": "Ақ Агротекс 30. Өсімдіктерді жабуға арналған ақ төсем.",
+    "article": "DEMO-MAM-032",
+    "images": [
+      "assets/images/products/agrotex-white-30.png"
+    ],
+    "attributes": {
+      "surfaceDensity": 30,
+      "width": 3200,
+      "length": 10000
+    },
+    "attributesDemo": true,
+    "applications": [],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 4600,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 4665,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 72,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 4730,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 4795,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 4860,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 4920,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 76,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 4985,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 5050,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 5115,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 5180,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 80,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 5245,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "agrotex-black-60",
+    "slug": "agrotex-black-60",
+    "categoryId": "coverings",
+    "brandId": "agrotex",
+    "nameRu": "Агротекс 60, чёрный мульчирующий",
+    "nameKz": "Қара Агротекс 60, мульчалауға арналған",
+    "descriptionRu": "Агротекс 60, чёрный мульчирующий. Чёрное мульчирующее полотно для укрытия грунта.",
+    "descriptionKz": "Қара Агротекс 60, мульчалауға арналған. Топырақты мульчалауға арналған қара төсем.",
+    "article": "DEMO-MAM-033",
+    "images": [
+      "assets/images/products/agrotex-black-60.png"
+    ],
+    "attributes": {
+      "surfaceDensity": 60,
+      "width": 1600,
+      "length": 10000
+    },
+    "attributesDemo": true,
+    "applications": [],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 5300,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 78,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 5375,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 5450,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 5525,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 5595,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 4,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 5670,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 5745,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 5820,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 5895,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 8,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 5970,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 6040,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "lewod-dl10p-120",
+    "slug": "lewod-dl10p-120",
+    "categoryId": "fasteners",
+    "brandId": "lewod",
+    "nameRu": "Дюбель LEWOD DL10P, 120 мм",
+    "nameKz": "LEWOD DL10P дюбелі, 120 мм",
+    "descriptionRu": "Дюбель LEWOD DL10P, 120 мм. Тарельчатый крепёж для фиксации теплоизоляционных плит.",
+    "descriptionKz": "LEWOD DL10P дюбелі, 120 мм. Жылу оқшаулағыш тақталарды бекітетін жалпақ басты дюбель.",
+    "article": "DEMO-MAM-034",
+    "images": [
+      "assets/images/products/lewod-dl10p-120.png"
+    ],
+    "attributes": {
+      "length": 120,
+      "diameter": 10
+    },
+    "attributesDemo": true,
+    "applications": [
+      "facade"
+    ],
+    "unit": "pcs",
+    "unitLabelRu": "шт.",
+    "unitLabelKz": "дана",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 85,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 85,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 85,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 90,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 90,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 90,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 90,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 13,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 95,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 14,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 95,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 95,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 95,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "lewod-dl10mt-160",
+    "slug": "lewod-dl10mt-160",
+    "categoryId": "fasteners",
+    "brandId": "lewod",
+    "nameRu": "Дюбель LEWOD DL 10MT, 160 мм",
+    "nameKz": "LEWOD DL 10MT дюбелі, 160 мм",
+    "descriptionRu": "Дюбель LEWOD DL 10MT, 160 мм. Тарельчатый крепёж для фиксации теплоизоляционных плит.",
+    "descriptionKz": "LEWOD DL 10MT дюбелі, 160 мм. Жылу оқшаулағыш тақталарды бекітетін жалпақ басты дюбель.",
+    "article": "DEMO-MAM-035",
+    "images": [
+      "assets/images/products/lewod-dl10mt-160.jpg"
+    ],
+    "attributes": {
+      "length": 160,
+      "diameter": 10
+    },
+    "attributesDemo": true,
+    "applications": [
+      "facade"
+    ],
+    "unit": "pcs",
+    "unitLabelRu": "шт.",
+    "unitLabelKz": "дана",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 125,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 125,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 130,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 16,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 130,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 17,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 130,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 135,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 135,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 135,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 140,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 140,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 145,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 24,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "lewod-dlp10p-140",
+    "slug": "lewod-dlp10p-140",
+    "categoryId": "fasteners",
+    "brandId": "lewod",
+    "nameRu": "Дюбель LEWOD DLP 10P, 140 мм",
+    "nameKz": "LEWOD DLP 10P дюбелі, 140 мм",
+    "descriptionRu": "Дюбель LEWOD DLP 10P, 140 мм. Тарельчатый крепёж для фиксации теплоизоляционных плит.",
+    "descriptionKz": "LEWOD DLP 10P дюбелі, 140 мм. Жылу оқшаулағыш тақталарды бекітетін жалпақ басты дюбель.",
+    "article": "DEMO-MAM-036",
+    "images": [
+      "assets/images/products/lewod-dlp10p-140.png"
+    ],
+    "attributes": {
+      "length": 140,
+      "diameter": 10
+    },
+    "attributesDemo": true,
+    "applications": [
+      "facade"
+    ],
+    "unit": "pcs",
+    "unitLabelRu": "шт.",
+    "unitLabelKz": "дана",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 110,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 110,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 22,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 110,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 115,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 115,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 115,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 26,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 115,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 120,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 120,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 120,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "in_stock",
+        "stockQuantity": 30,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 125,
+        "currency": "KZT",
+        "unit": "pcs",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-kl",
+    "slug": "isospan-kl",
+    "categoryId": "accessories",
+    "brandId": "isospan",
+    "nameRu": "Соединительная лента ИЗОСПАН KL",
+    "nameKz": "ИЗОСПАН KL жалғағыш таспасы",
+    "descriptionRu": "Соединительная лента ИЗОСПАН KL. Монтажная лента для соединения и герметизации полотен.",
+    "descriptionKz": "ИЗОСПАН KL жалғағыш таспасы. Төсемдерді жалғауға және түйіскен жерлерін бітеуге арналған таспа.",
+    "article": "DEMO-MAM-037",
+    "images": [
+      "assets/images/categories/accessories.jpg"
+    ],
+    "attributes": {
+      "width": 15,
+      "length": 50000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "roof"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 4300,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 28,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 4360,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 4420,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 4480,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 4540,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 32,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 4600,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 4660,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 4720,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 4780,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 36,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 4840,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 4900,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-ml-proff",
+    "slug": "isospan-ml-proff",
+    "categoryId": "accessories",
+    "brandId": "isospan",
+    "nameRu": "Лента ИЗОСПАН ML proff",
+    "nameKz": "ИЗОСПАН ML proff таспасы",
+    "descriptionRu": "Лента ИЗОСПАН ML proff. Монтажная лента для соединения и герметизации полотен.",
+    "descriptionKz": "ИЗОСПАН ML proff таспасы. Төсемдерді жалғауға және түйіскен жерлерін бітеуге арналған таспа.",
+    "article": "DEMO-MAM-038",
+    "images": [
+      "assets/images/products/isospan-ml-proff.png"
+    ],
+    "attributes": {
+      "width": 60,
+      "length": 25000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "roof"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 7150,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 7250,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 7350,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 7450,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 7550,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 7650,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 7750,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 41,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 7850,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 42,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 7950,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 8050,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 8150,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-fl",
+    "slug": "isospan-fl",
+    "categoryId": "accessories",
+    "brandId": "isospan",
+    "nameRu": "Лента ИЗОСПАН FL",
+    "nameKz": "ИЗОСПАН FL таспасы",
+    "descriptionRu": "Лента ИЗОСПАН FL. Монтажная лента для соединения и герметизации полотен.",
+    "descriptionKz": "ИЗОСПАН FL таспасы. Төсемдерді жалғауға және түйіскен жерлерін бітеуге арналған таспа.",
+    "article": "DEMO-MAM-039",
+    "images": [
+      "assets/images/categories/accessories.jpg"
+    ],
+    "attributes": {
+      "width": 50,
+      "length": 50000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "roof"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 3600,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 3650,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 3700,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 44,
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 3750,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 45,
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 3800,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 3850,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 3900,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 3955,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 4005,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 4055,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 4105,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 52,
+        "demo": true
+      }
+    ]
+  },
+  {
+    "id": "isospan-kl-plus",
+    "slug": "isospan-kl-plus",
+    "categoryId": "accessories",
+    "brandId": "isospan",
+    "nameRu": "Соединительная лента ИЗОСПАН KL+",
+    "nameKz": "ИЗОСПАН KL+ жалғағыш таспасы",
+    "descriptionRu": "Соединительная лента ИЗОСПАН KL+. Монтажная лента для соединения и герметизации полотен.",
+    "descriptionKz": "ИЗОСПАН KL+ жалғағыш таспасы. Төсемдерді жалғауға және түйіскен жерлерін бітеуге арналған таспа.",
+    "article": "DEMO-MAM-040",
+    "images": [
+      "assets/images/categories/accessories.jpg"
+    ],
+    "attributes": {
+      "width": 25,
+      "length": 25000
+    },
+    "attributesDemo": true,
+    "applications": [
+      "walls",
+      "roof"
+    ],
+    "unit": "roll",
+    "unitLabelRu": "рулон",
+    "unitLabelKz": "орам",
+    "documents": [],
+    "regionalOffers": [
+      {
+        "cityId": "almaty",
+        "price": 5400,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "astana",
+        "price": 5475,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 50,
+        "demo": true
+      },
+      {
+        "cityId": "shymkent",
+        "price": 5550,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktau",
+        "price": 5625,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      },
+      {
+        "cityId": "aktobe",
+        "price": 5700,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "atyrau",
+        "price": 5780,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 54,
+        "demo": true
+      },
+      {
+        "cityId": "karaganda",
+        "price": 5855,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "kostanay",
+        "price": 5930,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "out_of_stock",
+        "stockQuantity": 0,
+        "demo": true
+      },
+      {
+        "cityId": "pavlodar",
+        "price": 6005,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "unknown",
+        "demo": true
+      },
+      {
+        "cityId": "uralsk",
+        "price": 6080,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "in_stock",
+        "stockQuantity": 58,
+        "demo": true
+      },
+      {
+        "cityId": "ust-kamenogorsk",
+        "price": 6155,
+        "currency": "KZT",
+        "unit": "roll",
+        "stockStatus": "on_request",
+        "demo": true
+      }
+    ]
+  }
+]

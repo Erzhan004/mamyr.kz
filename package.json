@@ -1,0 +1,19 @@
+{
+  "name": "mamyr-mockup",
+  "version": "1.0.0",
+  "description": "Интерактивный многостраничный мокап сайта ГК «МАМЫР» (HTML / CSS / Vanilla JS).   Каталог — центр продукта; корзина и оплата намеренно не реализованы.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build:map": "node scripts/build-kz-map.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "d3-geo": "^3.1.2"
+  }
+}

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>МАМЫР — сравнение концепций сайта</title>
+<meta name="description" content="Три рабочие концепции корпоративного каталога группы компаний МАМЫР для выбора заказчиком.">
+<style>
+  :root {
+    --bg: #f7f7f4;
+    --surface: #ffffff;
+    --text: #202b26;
+    --muted: #5e6963;
+    --line: #dde2dc;
+    --green: #123d2e;
+    --accent: #f3c343;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Noto Sans", system-ui, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, #eef1eb 0%, var(--bg) 240px);
+    line-height: 1.5;
+  }
+  a { color: var(--green); }
+  .wrap {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+  }
+  .intro {
+    max-width: 46rem;
+    margin-bottom: 2.5rem;
+  }
+  .intro__eyebrow {
+    margin: 0 0 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    line-height: 1.15;
+    color: var(--green);
+    letter-spacing: -0.02em;
+  }
+  .intro p { margin: 0; color: var(--muted); font-size: 1.0625rem; }
+  .note {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background: #fff8e1;
+    border-left: 3px solid var(--accent);
+    color: var(--text);
+    font-size: 0.9375rem;
+  }
+  .cards {
+    display: grid;
+    gap: 1.25rem;
+  }
+  @media (min-width: 960px) {
+    .cards { grid-template-columns: repeat(3, 1fr); }
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+  }
+  .card__shots {
+    display: grid;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    background: #e9ebe6;
+  }
+  .card__shots img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #dfe4dc;
+    border: 1px solid var(--line);
+  }
+  .card__shots .shot-mobile {
+    max-width: 11rem;
+    justify-self: start;
+  }
+  .card__body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
+  }
+  .card__label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--green);
+  }
+  .card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9375rem;
+    flex: 1;
+  }
+  .card ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    color: var(--text);
+    font-size: 0.875rem;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.625rem 1rem;
+    background: var(--green);
+    color: #fff !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9375rem;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  .placeholder {
+    aspect-ratio: 16/10;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 1rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    background: repeating-linear-gradient(-45deg, #e9ebe6, #e9ebe6 8px, #e4e7e1 8px, #e4e7e1 16px);
+  }
+  h3 {
+    margin: 3rem 0 1rem;
+    font-size: 1.375rem;
+    color: var(--green);
+  }
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    min-width: 40rem;
+  }
+  th, td {
+    padding: 0.75rem 0.875rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #f1f2ed;
+    color: var(--green);
+    font-weight: 700;
+  }
+  tr:last-child td { border-bottom: 0; }
+  .footer {
+    margin-top: 2.5rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="intro">
+      <p class="intro__eyebrow">Демонстрация для заказчика</p>
+      <h1>Три концепции сайта МАМЫР</h1>
+      <p>Один ассортимент, одни контакты и одна бизнес-логика. Различаются архитектура интерфейса, навигация, композиция экранов и пользовательские сценарии.</p>
+      <p class="note">Это нейтральная страница выбора. Ни один вариант не отмечен как «лучший» — сравнение за заказчиком.</p>
+    </header>
+
+    <section class="cards" aria-label="Варианты сайта">
+      <article class="card">
+        <div class="card__shots">
+          <img src="assets/images/presentation/v1-desktop.png" alt="Variant 1 — desktop главная" width="1200" height="750" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'Скриншот desktop появится после генерации (v1-desktop.png)'}))">
+          <img class="shot-mobile" src="assets/images/presentation/v1-mobile.png" alt="Variant 1 — mobile" width="390" height="844" onerror="this.style.display='none'">
+        </div>
+        <div class="card__body">
+          <p class="card__label">Variant 1</p>
+          <h2>Balanced Corporate</h2>
+          <p>Сбалансированный корпоративный каталог: зелёная кнопка каталога, mega-menu, hero с материалами, карта и привычная структура разделов.</p>
+          <ul>
+            <li>Каталог через кнопку в шапке + mega menu</li>
+            <li>Классический hero + блоки категорий</li>
+            <li>Карта с карточкой филиала слева</li>
+            <li>Мобильная нижняя навигация</li>
+          </ul>
+          <a class="btn" href="./index.html">Открыть сайт</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__shots">
+          <img src="assets/images/presentation/v2-desktop.png" alt="Variant 2 — desktop главная" width="1200" height="750" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'Скриншот desktop появится после генерации (v2-desktop.png)'}))">
+          <img class="shot-mobile" src="assets/images/presentation/v2-mobile.png" alt="Variant 2 — mobile" width="390" height="844" onerror="this.style.display='none'">
+        </div>
+        <div class="card__body">
+          <p class="card__label">Variant 2</p>
+          <h2>Architectural Corporate</h2>
+          <p>Редакционная корпоративная подача: компактная шапка, широкий dropdown каталога, крупные фото, открытые сетки без тяжёлых карточек.</p>
+          <ul>
+            <li>Центральная навигация + expandable search</li>
+            <li>Hero «Материалы для надёжного строительства»</li>
+            <li>Горизонтальные фильтры + drawer</li>
+            <li>Контакты — вертикальный accordion</li>
+          </ul>
+          <a class="btn" href="./variant-2/index.html">Открыть сайт</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__shots">
+          <img src="assets/images/presentation/v3-desktop.png" alt="Variant 3 — desktop главная" width="1200" height="750" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',textContent:'Скриншот desktop появится после генерации (v3-desktop.png)'}))">
+          <img class="shot-mobile" src="assets/images/presentation/v3-mobile.png" alt="Variant 3 — mobile" width="390" height="844" onerror="this.style.display='none'">
+        </div>
+        <div class="card__body">
+          <p class="card__label">Variant 3</p>
+          <h2>Professional Catalogue</h2>
+          <p>Функциональный товарный каталог: категории и поиск в первом экране, быстрый подбор, список/сетка, сравнение до 3 товаров.</p>
+          <ul>
+            <li>Широкий поиск + жёлтые CTA</li>
+            <li>Quick finder и товары из каталога</li>
+            <li>Сравнение характеристик</li>
+            <li>Контакты: список городов ↔ детали</li>
+          </ul>
+          <a class="btn" href="./variant-3/index.html">Открыть сайт</a>
+        </div>
+      </article>
+    </section>
+
+    <h3>Сравнение функциональных особенностей</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Критерий</th>
+            <th>Variant 1</th>
+            <th>Variant 2</th>
+            <th>Variant 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Концепция</td>
+            <td>Balanced Corporate</td>
+            <td>Architectural Corporate</td>
+            <td>Professional Catalogue</td>
+          </tr>
+          <tr>
+            <td>Шапка</td>
+            <td>Кнопка каталога + поиск + действия</td>
+            <td>Компактная: логотип / nav / expandable search</td>
+            <td>Широкий поиск + «Найти», каталог одной точкой входа</td>
+          </tr>
+          <tr>
+            <td>Навигация каталога</td>
+            <td>Mega menu / drill-down</td>
+            <td>Широкий dropdown под навигацией</td>
+            <td>Сайдбар категорий на главной + кнопка в шапке</td>
+          </tr>
+          <tr>
+            <td>Категории</td>
+            <td>Карточки в сетке</td>
+            <td>Открытая сетка фото + название</td>
+            <td>Плотная сетка + быстрый доступ с главной</td>
+          </tr>
+          <tr>
+            <td>Товары</td>
+            <td>Стандартные карточки</td>
+            <td>Сдержанные редакционные карточки</td>
+            <td>Компактные карточки + режим списка</td>
+          </tr>
+          <tr>
+            <td>Фильтры</td>
+            <td>Боковая / стандартная панель</td>
+            <td>Горизонтальная панель + «Все фильтры»</td>
+            <td>Постоянная левая панель на desktop</td>
+          </tr>
+          <tr>
+            <td>Карточка товара</td>
+            <td>Классическая 2-колонка</td>
+            <td>Галерея + buybox + якоря разделов</td>
+            <td>До 3 колонок + жёлтая заявка + сравнить</td>
+          </tr>
+          <tr>
+            <td>Контакты</td>
+            <td>Accordion городов</td>
+            <td>Строгий вертикальный accordion</td>
+            <td>Список слева / детали справа (mobile accordion)</td>
+          </tr>
+          <tr>
+            <td>Карта</td>
+            <td>Текст + карта, карточка филиала</td>
+            <td>Широкая корпоративная композиция</td>
+            <td>Список городов ↔ маркеры синхронно</td>
+          </tr>
+          <tr>
+            <td>Доп. функции</td>
+            <td>Базовый набор</td>
+            <td>Сервисы / калькулятор в шапке</td>
+            <td>Quick finder + сравнение до 3 товаров</td>
+          </tr>
+          <tr>
+            <td>Мобильная навигация</td>
+            <td>Нижняя панель</td>
+            <td>Лёгкая шапка / меню без bottom-nav</td>
+            <td>Нижняя: Главная / Каталог / Сравнение / Контакты</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="footer">
+      После публикации на GitHub Pages:<br>
+      Variant 1 — <code>https://erzhan004.github.io/mamyr.kz/</code><br>
+      Variant 2 — <code>https://erzhan004.github.io/mamyr.kz/variant-2/</code><br>
+      Variant 3 — <code>https://erzhan004.github.io/mamyr.kz/variant-3/</code><br>
+      Эта страница — <code>https://erzhan004.github.io/mamyr.kz/presentation.html</code>
+    </p>
+  </div>
+</body>
+</html>

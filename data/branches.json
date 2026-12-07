@@ -112,20 +112,6 @@
     "mapQuery": "Казахстан, Костанай, ул. Киевская, 17"
   },
   {
-    "id": "pavlodar",
-    "slug": "pavlodar",
-    "cityId": "pavlodar",
-    "nameRu": "Филиал: Павлодар",
-    "nameKz": "Павлодар филиалы",
-    "addressRu": "ул. Торговая, 4",
-    "addressKz": "Торговая көшесі, 4",
-    "phone": "+77011376511",
-    "email": "alexandr@mamyr.kz",
-    "hoursRu": "Уточняйте у менеджера",
-    "hoursKz": "Жұмыс уақытын менеджерден нақтылаңыз",
-    "mapQuery": "Казахстан, Павлодар, ул. Торговая, 4"
-  },
-  {
     "id": "uralsk",
     "slug": "uralsk",
     "cityId": "uralsk",

@@ -1,0 +1,244 @@
+[
+  {
+    "id": "stone-wool",
+    "slug": "stone-wool",
+    "nameRu": "Каменная вата",
+    "nameKz": "Тас мақта",
+    "descriptionRu": "Плиты и маты из минеральных волокон для утепления и звукоизоляции.",
+    "descriptionKz": "Жылу мен дыбысты оқшаулауға арналған минералды талшықты тақталар мен төсеніштер.",
+    "productCount": 181,
+    "image": "assets/images/categories/stone-wool.jpg",
+    "filterKeys": [
+      "thickness",
+      "density",
+      "length",
+      "width"
+    ],
+    "parentId": null,
+    "sortOrder": 1
+  },
+  {
+    "id": "glass-wool",
+    "slug": "glass-wool",
+    "nameRu": "Теплоизоляция на основе стекловолокна",
+    "nameKz": "Шыны талшықты жылу оқшаулағыштар",
+    "descriptionRu": "Упругие рулоны и плиты для каркасных конструкций.",
+    "descriptionKz": "Қаңқалы құрылымдарға арналған серпімді орамдар мен тақталар.",
+    "productCount": 67,
+    "image": "assets/images/categories/glass-wool.jpg",
+    "filterKeys": [
+      "thickness",
+      "length",
+      "width"
+    ],
+    "parentId": null,
+    "sortOrder": 2
+  },
+  {
+    "id": "geotextile",
+    "slug": "geotextile",
+    "nameRu": "Геотекстиль",
+    "nameKz": "Геотекстиль",
+    "descriptionRu": "Нетканые полотна для разделения грунтовых слоёв и фильтрации воды.",
+    "descriptionKz": "Топырақ қабаттарын ажыратуға және суды сүзуге арналған тоқыма емес төсемдер.",
+    "productCount": 3,
+    "image": "assets/images/categories/geotextile.jpg",
+    "filterKeys": [
+      "surfaceDensity",
+      "width"
+    ],
+    "parentId": null,
+    "sortOrder": 3
+  },
+  {
+    "id": "vapor-barrier",
+    "slug": "vapor-barrier",
+    "nameRu": "Паро-влагоизоляционные материалы",
+    "nameKz": "Бу мен ылғалдан оқшаулайтын материалдар",
+    "descriptionRu": "Плёнки и мембраны для защиты конструкций от пара, ветра и влаги.",
+    "descriptionKz": "Құрылымдарды будан, желден және ылғалдан қорғайтын үлдірлер мен мембраналар.",
+    "productCount": 43,
+    "image": "assets/images/categories/vapor-barrier.jpg",
+    "filterKeys": [
+      "width",
+      "area"
+    ],
+    "parentId": null,
+    "sortOrder": 4
+  },
+  {
+    "id": "xps",
+    "slug": "xps",
+    "nameRu": "XPS",
+    "nameKz": "XPS жылу оқшаулағыштары",
+    "descriptionRu": "Плиты из экструзионного пенополистирола для теплоизоляции зданий.",
+    "descriptionKz": "Ғимараттарды жылылауға арналған экструзиялық көбікполистирол тақталары.",
+    "productCount": 15,
+    "image": "assets/images/categories/xps.jpg",
+    "filterKeys": [
+      "thickness",
+      "length",
+      "width"
+    ],
+    "parentId": null,
+    "sortOrder": 5
+  },
+  {
+    "id": "rubber-insulation",
+    "slug": "rubber-insulation",
+    "nameRu": "Каучуковая изоляция",
+    "nameKz": "Каучук оқшаулағыштары",
+    "descriptionRu": "Гибкая изоляция из вспененного каучука для инженерных сетей.",
+    "descriptionKz": "Инженерлік желілерге арналған көбіктендірілген каучуктан жасалған иілгіш оқшаулағыштар.",
+    "productCount": 7,
+    "image": "assets/images/categories/rubber-insulation.png",
+    "filterKeys": [
+      "thickness",
+      "innerDiameter"
+    ],
+    "parentId": null,
+    "sortOrder": 6
+  },
+  {
+    "id": "technical-insulation",
+    "slug": "technical-insulation",
+    "nameRu": "Техническая изоляция",
+    "nameKz": "Техникалық оқшаулағыштар",
+    "descriptionRu": "Маты и цилиндры для изоляции трубопроводов и оборудования.",
+    "descriptionKz": "Құбырлар мен жабдықтарды оқшаулауға арналған төсеніштер мен цилиндрлер.",
+    "productCount": 13,
+    "image": "assets/images/categories/technical-insulation.png",
+    "filterKeys": [
+      "thickness"
+    ],
+    "parentId": null,
+    "sortOrder": 7
+  },
+  {
+    "id": "izodom",
+    "slug": "izodom",
+    "nameRu": "Изодом / Стеклоткани",
+    "nameKz": "Изодом / шыны маталар",
+    "descriptionRu": "Рулонные материалы для подложек и защитных слоёв.",
+    "descriptionKz": "Төсемдер мен қорғаныш қабаттарына арналған орам материалдар.",
+    "productCount": 8,
+    "image": "assets/images/categories/izodom.jpg",
+    "filterKeys": [
+      "width",
+      "length"
+    ],
+    "parentId": null,
+    "sortOrder": 8
+  },
+  {
+    "id": "coverings",
+    "slug": "coverings",
+    "nameRu": "Укрывные материалы",
+    "nameKz": "Жабын материалдары",
+    "descriptionRu": "Полотна для укрытия растений и защиты поверхностей.",
+    "descriptionKz": "Өсімдіктерді жабуға және беттерді қорғауға арналған материалдар.",
+    "productCount": 24,
+    "image": "assets/images/categories/coverings.jpg",
+    "filterKeys": [
+      "surfaceDensity",
+      "width"
+    ],
+    "parentId": null,
+    "sortOrder": 9
+  },
+  {
+    "id": "fasteners",
+    "slug": "fasteners",
+    "nameRu": "Дюбели и крепёж",
+    "nameKz": "Дюбельдер мен бекіткіштер",
+    "descriptionRu": "Тарельчатые дюбели для крепления плит теплоизоляции.",
+    "descriptionKz": "Жылу оқшаулағыш тақталарды бекітуге арналған жалпақ басты дюбельдер.",
+    "productCount": 9,
+    "image": "assets/images/categories/fasteners.png",
+    "filterKeys": [
+      "length",
+      "diameter"
+    ],
+    "parentId": null,
+    "sortOrder": 10
+  },
+  {
+    "id": "accessories",
+    "slug": "accessories",
+    "nameRu": "Сопутствующие товары",
+    "nameKz": "Қосалқы тауарлар",
+    "descriptionRu": "Ленты и принадлежности для монтажа изоляции.",
+    "descriptionKz": "Оқшаулағыштарды орнатуға арналған таспалар мен керек-жарақтар.",
+    "productCount": 21,
+    "image": "assets/images/categories/accessories.jpg",
+    "filterKeys": [
+      "width",
+      "length"
+    ],
+    "parentId": null,
+    "sortOrder": 11
+  },
+  {
+    "id": "stone-wool-boards",
+    "slug": "stone-wool-boards",
+    "nameRu": "Плиты каменной ваты",
+    "nameKz": "Тас мақта тақталары",
+    "descriptionRu": "Жёсткие и полужёсткие плиты для фасадов, кровли и перегородок.",
+    "descriptionKz": "Фасад, шатыр және қалқаларға арналған қатты және жартылай қатты тақталар.",
+    "productCount": 0,
+    "image": "assets/images/categories/stone-wool.jpg",
+    "filterKeys": [
+      "thickness",
+      "density"
+    ],
+    "parentId": "stone-wool",
+    "sortOrder": 1
+  },
+  {
+    "id": "stone-wool-mats",
+    "slug": "stone-wool-mats",
+    "nameRu": "Маты и рулоны",
+    "nameKz": "Төсеніштер мен орамдар",
+    "descriptionRu": "Мягкие маты для каркасных конструкций и перекрытий.",
+    "descriptionKz": "Қаңқалы құрылымдар мен жабындарға арналған жұмсақ төсеніштер.",
+    "productCount": 0,
+    "image": "assets/images/categories/stone-wool.jpg",
+    "filterKeys": [
+      "thickness"
+    ],
+    "parentId": "stone-wool",
+    "sortOrder": 2
+  },
+  {
+    "id": "vapor-films",
+    "slug": "vapor-films",
+    "nameRu": "Пароизоляционные плёнки",
+    "nameKz": "Бу оқшаулағыш үлдірлер",
+    "descriptionRu": "Плёнки для защиты утеплителя от паропереноса.",
+    "descriptionKz": "Жылу оқшаулағышты будан қорғауға арналған үлдірлер.",
+    "productCount": 0,
+    "image": "assets/images/categories/vapor-barrier.jpg",
+    "filterKeys": [
+      "width",
+      "area"
+    ],
+    "parentId": "vapor-barrier",
+    "sortOrder": 1
+  },
+  {
+    "id": "vapor-membranes",
+    "slug": "vapor-membranes",
+    "nameRu": "Гидро-ветрозащитные мембраны",
+    "nameKz": "Гидро-желден қорғау мембраналары",
+    "descriptionRu": "Диффузионные мембраны для кровель и фасадов.",
+    "descriptionKz": "Шатыр мен фасадқа арналған диффузиялық мембраналар.",
+    "productCount": 0,
+    "image": "assets/images/categories/vapor-barrier.jpg",
+    "filterKeys": [
+      "width",
+      "area"
+    ],
+    "parentId": "vapor-barrier",
+    "sortOrder": 2
+  }
+]
